@@ -14,9 +14,16 @@ Mes travaux couvrent aussi la présélection des systèmes d’ammoniac, la sép
 
 Mes outils couvrent désormais aussi la surveillance des procédés, la fiabilité humaine, l’inspection fondée sur le risque et la TEA/comptabilité environnementale partielle du biométhane.
 
-> Guide localisé du README principal en anglais : objectifs, fonctions et limites des preuves pour 36 projets. Les détails techniques figurent dans la version anglaise et les dépôts. Revue : 2026-11-24 ; les calculs de validation n’ont pas été réexécutés indépendamment pour cette mise à jour.
+> Guide localisé du README principal en anglais : objectifs, fonctions et limites des preuves pour 37 projets. Les détails techniques figurent dans la version anglaise et les dépôts. Revue : 2026-12-04 ; les calculs de validation n’ont pas été réexécutés indépendamment pour cette mise à jour.
 
 ## Nouvelles applications publiques
+
+### [piping-core](https://github.com/lyullee/piping-core)
+
+PipingCore 0.2.0 est un moteur Python 3.12+ sans interface graphique, sous licence MIT, destiné à la recherche en tuyauterie. Son cœur utilise la bibliothèque standard ; l’API `piping_core` expose calculs et revues de preuves, contrats typés, arithmétique exacte et provenance enregistrée. Les modules de pression, matériaux, flexibilité, fabrication, inspection et essais enregistrent 4 842 sélecteurs : un inventaire logiciel, sans qualification indépendante de 4 842 applications techniques.
+
+- Le [cœur PyPI 0.2.0](https://pypi.org/project/piping-core/0.2.0/) et les [wheels/sources](https://github.com/lyullee/piping-core/releases/tag/v0.2.0) sont publics. L’indexeur PDF optionnel est un wheel séparé ; sa sortie ne constitue pas un catalogue technique compatible. Normes, tables et bases de référence sont exclues. Les opérations dépendantes des données nécessitent des catalogues compatibles explicitement fournis et 33 clés liées à l’édition ; de nombreux contrôles visent B31.3-2008. Un nouveau PDF seul ne suffit pas.
+- Le [rapport public](https://github.com/lyullee/piping-core/blob/main/PUBLICATION_REPORT.json) rapporte 19 tests du cœur et deux de l’indexeur, des calculs synthétiques, des contrôles de données manquantes/d’isolation et certaines comparaisons privées. Ces données privées ne sont pas des références publiques ; le corpus historique complet de vérification technique n’a pas été réexécuté. Ce profil examine le code public, les tests et les publications sans relancer les calculs. Les contrôles logiciels et de contenu n’établissent ni certification ASME, ni conformité intégrale, ni aptitude sur site.
 
 ### [lh2-process-simulator](https://github.com/lyullee/lh2-process-simulator)
 

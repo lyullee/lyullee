@@ -14,9 +14,16 @@ Weitere Themen sind Ammoniakversorgung, dynamische PSA/VPSA-Trennung sowie zeita
 
 Hinzugekommen sind Prozessüberwachung, menschliche Zuverlässigkeit, risikobasierte Inspektion sowie Biomethan-TEA und partielle Umweltbilanzierung.
 
-> Lokalisierter Leitfaden zum englischen Haupt-README mit Zielen, Funktionen und Evidenzgrenzen aller 36 Projekte. Technische Einzelheiten stehen im englischen Text und in den Repositories. Prüfdatum: 2026-11-24; Validierungsrechnungen wurden für diese Profiländerung nicht unabhängig wiederholt.
+> Lokalisierter Leitfaden zum englischen Haupt-README mit Zielen, Funktionen und Evidenzgrenzen aller 37 Projekte. Technische Einzelheiten stehen im englischen Text und in den Repositories. Prüfdatum: 2026-12-04; Validierungsrechnungen wurden für diese Profiländerung nicht unabhängig wiederholt.
 
 ## Neue öffentliche Anwendungen
+
+### [piping-core](https://github.com/lyullee/piping-core)
+
+PipingCore 0.2.0 ist eine MIT-lizenzierte Python-3.12+-Engine ohne grafische Oberfläche für die Rohrleitungsforschung. Der Kern verwendet die Standardbibliothek; die API `piping_core` bietet Berechnungs- und Evidenzmodule, typisierte Operationsverträge, exakte Arithmetik und gespeicherte Ausführungsnachweise. Druckauslegung, Werkstoffe, Flexibilität, Fertigung, Prüfung und Tests umfassen 4.842 registrierte Selektoren. Das ist ein Softwareinventar, keine unabhängige Qualifizierung von 4.842 technischen Anwendungen.
+
+- [PyPI-Kern 0.2.0](https://pypi.org/project/piping-core/0.2.0/) und [Wheels/Quellen](https://github.com/lyullee/piping-core/releases/tag/v0.2.0) sind öffentlich. Der optionale PDF-Textindexer ist ein separates Wheel; sein Ergebnis ist kein kompatibler technischer Katalog. Normtexte, Referenztabellen und Datenbanken sind ausgeschlossen. Datenabhängige Operationen benötigen ausdrücklich angeschlossene kompatible Kataloge und 33 editionsgebundene Referenzschlüssel; viele Quellprüfungen betreffen B31.3-2008. Ein neues PDF allein genügt nicht.
+- Der [öffentliche Bericht](https://github.com/lyullee/piping-core/blob/main/PUBLICATION_REPORT.json) nennt 19 Kern- und zwei Indexertests, synthetische Berechnungen, Fehlendaten-/Profilisolationsprüfungen und ausgewählte private Ergebnisvergleiche. Private Daten sind keine öffentlichen Benchmarks; der vollständige historische technische Prüfkorpus wurde nicht erneut ausgeführt. Dieses Profil prüft öffentlichen Code, Testdefinitionen und Veröffentlichungen ohne erneute Forschungsrechnungen. Software- und Inhaltsprüfungen belegen weder ASME-Zertifizierung noch vollständige Normkonformität oder Feldeignung.
 
 ### [lh2-process-simulator](https://github.com/lyullee/lh2-process-simulator)
 

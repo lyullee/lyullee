@@ -14,9 +14,16 @@ También trabajo en cribado de suministro de amoníaco, separación dinámica PS
 
 Mis herramientas incluyen también monitoreo de procesos, fiabilidad humana, inspección basada en riesgo y TEA/contabilidad ambiental parcial del biometano.
 
-> Guía localizada del README principal en inglés: objetivos, funciones y límites de la evidencia de los 36 proyectos. Los detalles técnicos están en la versión inglesa y en cada repositorio. Revisión: 2026-11-24; no se repitieron de forma independiente los cálculos de validación para esta actualización.
+> Guía localizada del README principal en inglés: objetivos, funciones y límites de la evidencia de los 37 proyectos. Los detalles técnicos están en la versión inglesa y en cada repositorio. Revisión: 2026-12-04; no se repitieron de forma independiente los cálculos de validación para esta actualización.
 
 ## Nuevas aplicaciones públicas
+
+### [piping-core](https://github.com/lyullee/piping-core)
+
+PipingCore 0.2.0 es un motor Python 3.12+ sin interfaz gráfica, con licencia MIT, para investigación de tuberías. El núcleo usa la biblioteca estándar; la API `piping_core` ofrece cálculos y revisión de evidencias, contratos tipados, aritmética exacta y procedencia de ejecución almacenada. Los módulos de presión, materiales, flexibilidad, fabricación, inspección y pruebas registran 4.842 selectores: un inventario de software, no 4.842 aplicaciones técnicas calificadas de forma independiente.
+
+- El [núcleo PyPI 0.2.0](https://pypi.org/project/piping-core/0.2.0/) y los [wheels/fuentes](https://github.com/lyullee/piping-core/releases/tag/v0.2.0) son públicos. El indexador PDF opcional es un wheel separado; su salida no es un catálogo técnico compatible. Se excluyen normas, tablas y bases de referencia. Las operaciones que dependen de datos requieren catálogos compatibles conectados explícitamente y 33 claves fijadas por edición; muchas comprobaciones se refieren a B31.3-2008. Un PDF nuevo por sí solo no basta.
+- El [informe público](https://github.com/lyullee/piping-core/blob/main/PUBLICATION_REPORT.json) comunica 19 pruebas del núcleo y dos del indexador, cálculos sintéticos, comprobaciones de datos ausentes/aislamiento y algunas comparaciones privadas. Los datos privados no son referencias públicas; no se repitió el corpus histórico completo de verificación técnica. Este perfil revisa código público, definiciones de pruebas y publicaciones sin repetir cálculos de investigación. Las comprobaciones de software y contenido no acreditan certificación ASME, conformidad integral ni aptitud en campo.
 
 ### [lh2-process-simulator](https://github.com/lyullee/lh2-process-simulator)
 

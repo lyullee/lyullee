@@ -18,11 +18,11 @@ I focus on **traceable scientific computing**: mass and energy accounting, numer
 
 ## Project guide
 
-This profile covers **36 research/software projects**, grouped by purpose. Together with the profile and website repositories, the account has 38 public repositories at the review date. Project descriptions follow their public documentation; their validation results have not been independently rerun for this profile update.
+This profile covers **37 research/software projects**, grouped by purpose. Together with the profile and website repositories, the account has 39 public repositories at the review date. Project descriptions follow their public documentation; their validation results have not been independently rerun for this profile update.
 
 | Area | Projects |
 | --- | --- |
-| Process simulation and risk integration | monitoring-diagnostics-toolkit · plantdesign-toolkit · rotorvibe · pipeline-safety-toolkit · h2physics · hydrogen-station-sim · lh2dt_models · prism · prism-dynasense · psa-dyna · process-monitoring-toolkit · process-risk-consequence-toolkit · lh2-process-simulator · pha-core-public |
+| Process simulation and risk integration | monitoring-diagnostics-toolkit · plantdesign-toolkit · rotorvibe · pipeline-safety-toolkit · h2physics · hydrogen-station-sim · lh2dt_models · prism · prism-dynasense · psa-dyna · process-monitoring-toolkit · process-risk-consequence-toolkit · lh2-process-simulator · pha-core-public · piping-core |
 | Safety knowledge systems | saga-py · saga-sts |
 | Release sources and dispersion | plumeswift · slabx · slabx-lh2 · degadisx · degali · lh2poolx · DynamicLH2PoolX |
 | Fire and storage-tank analysis | pifira · lh2-psv-tno-risk · lpg-fire-simulator |
@@ -32,6 +32,13 @@ This profile covers **36 research/software projects**, grouped by purpose. Toget
 | Materials and quantum methods | hydrogen-mlip-md · materials-corrosion-toolkit · hydrogen-local-energetics · qsafety-qae · psa-qae-resource-audit · nbcp-magnetocaloric-quantum-spectral-flow |
 
 ## New public applications
+
+### [piping-core](https://github.com/lyullee/piping-core)
+
+PipingCore 0.2.0 is an MIT-licensed, headless Python 3.12+ engine for piping engineering research. The standard-library core exposes calculation/evidence modules, typed operation contracts, exact arithmetic and stored execution provenance through the `piping_core` API. Pressure design, materials, flexibility, fabrication, examination and testing modules register 4,842 selectors; this is a software inventory, not 4,842 independently qualified engineering applications.
+
+- [PyPI core 0.2.0](https://pypi.org/project/piping-core/0.2.0/) and [release wheels/source](https://github.com/lyullee/piping-core/releases/tag/v0.2.0) are public. The optional PDF text indexer is a separate wheel; its output is not a compatible engineering catalog. Standards, reference tables and databases are excluded. Data-dependent operations require explicitly supplied, compatible catalogs and 33 edition-pinned reference keys; many source checks target B31.3-2008. A new PDF alone does not supply that provider.
+- [Publication report](https://github.com/lyullee/piping-core/blob/main/PUBLICATION_REPORT.json): upstream reports 19 core and two extractor tests, synthetic calculations, missing-data/profile-isolation checks and selected private output comparisons. Those private datasets are not public benchmarks; the complete historical engineering-verification corpus was not rerun. This profile reviewed public code, test definitions and publication records without rerunning research calculations. Software checks and content screening do not establish ASME certification, complete standards compliance or field suitability.
 
 ### [lh2-process-simulator](https://github.com/lyullee/lh2-process-simulator)
 
@@ -401,4 +408,4 @@ For research collaboration, hydrogen-safety modelling or scientific-software dis
 
 Consult each repository's licence, citation metadata/DOI, data policy and validation record before reuse. The descriptions here preserve the repositories' stated research boundaries; they do not independently certify safety-related outputs.
 
-<sub>Public-repository review: 2026-11-24 · 36 research projects + profile and website repositories (38 public repositories).</sub>
+<sub>Public-repository review: 2026-12-04 · 37 research projects + profile and website repositories (39 public repositories).</sub>
