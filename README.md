@@ -8,6 +8,15 @@
 
 [Research website](https://lyullee.github.io/) · [GitHub](https://github.com/lyullee) · [Google Scholar](https://scholar.google.com/citations?user=WZn0QQwAAAAJ) · [Primary email](mailto:lyullee@gmail.com) · [Secondary email](mailto:lyullee@kgs.or.kr)
 
+<!-- readme-navigation:start -->
+**On this page**
+
+[About me](#about-me)
+[Project guide](#project-guide) · [New public applications](#new-public-applications)
+[How the projects connect](#how-the-projects-connect) · [Tools and research practice](#tools-and-research-practice)
+[Contact and research use](#contact-and-research-use)
+<!-- readme-navigation:end -->
+
 ## About me
 
 I am **Ugwiyeon Lee (Lyul Lee)**, affiliated with **Korea Gas Safety Corporation** in the Republic of Korea. I develop scientific software at the intersection of chemical engineering, process safety, and computational research. My work turns physical models and research evidence into tools whose assumptions, inputs, and limitations can be inspected.

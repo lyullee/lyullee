@@ -6,6 +6,14 @@
 
 [研究ホームページ](https://lyullee.github.io/) · [GitHub](https://github.com/lyullee) · [Google Scholar](https://scholar.google.com/citations?user=WZn0QQwAAAAJ) · [主メール](mailto:lyullee@gmail.com) · [補助メール](mailto:lyullee@kgs.or.kr)
 
+<!-- readme-navigation:start -->
+**この文書の案内**
+
+[自己紹介](#自己紹介)
+[新しい公開アプリケーション](#新しい公開アプリケーション) · [プロジェクト](#プロジェクト)
+[連絡先と研究利用](#連絡先と研究利用)
+<!-- readme-navigation:end -->
+
 ## 自己紹介
 
 韓国ガス安全公社に所属する Ugwiyeon Lee（이우귀연、Lyul Lee）です。化学工学、プロセス安全、計算研究の接点で科学ソフトウェアを開発しています。水素設備の動的モデル、放出源・液体水素プール・拡散・火災、文書に基づく安全支援、原子スケールの水素エネルギー、量子計算手法を扱います。物理仮定、質量・エネルギー収支、数値収束、独立実験との比較、データの来歴を重視し、実装検証と物理的妥当性、古典計算と実機QPU測定を区別します。

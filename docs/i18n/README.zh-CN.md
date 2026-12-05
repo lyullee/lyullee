@@ -6,6 +6,14 @@
 
 [研究主页](https://lyullee.github.io/) · [GitHub](https://github.com/lyullee) · [Google Scholar](https://scholar.google.com/citations?user=WZn0QQwAAAAJ) · [主要邮箱](mailto:lyullee@gmail.com) · [备用邮箱](mailto:lyullee@kgs.or.kr)
 
+<!-- readme-navigation:start -->
+**本页导航**
+
+[关于我](#关于我)
+[新增公开应用](#新增公开应用) · [项目](#项目)
+[联系与研究使用](#联系与研究使用)
+<!-- readme-navigation:end -->
+
 ## 关于我
 
 我是韩国燃气安全公社的 Ugwiyeon Lee（이우귀연，Lyul Lee）。我在化学工程、过程安全与计算研究的交叉领域开发科学软件，研究范围包括氢能设备动态模型、泄漏源项、液氢液池、扩散与火灾分析、基于文档的安全助手、原子尺度氢能量学以及量子计算方法。我重视明确的物理假设、质量与能量守恒、数值收敛、独立实验比较和数据溯源，并区分软件验证、物理有效性验证、经典基线与真实量子硬件测量。

@@ -6,6 +6,14 @@
 
 [Forschungswebsite](https://lyullee.github.io/) · [GitHub](https://github.com/lyullee) · [Google Scholar](https://scholar.google.com/citations?user=WZn0QQwAAAAJ) · [Primäre E-Mail](mailto:lyullee@gmail.com) · [Zweite E-Mail](mailto:lyullee@kgs.or.kr)
 
+<!-- readme-navigation:start -->
+**Auf dieser Seite**
+
+[Über mich](#über-mich)
+[Neue öffentliche Anwendungen](#neue-öffentliche-anwendungen) · [Projekte](#projekte)
+[Kontakt und wissenschaftliche Nutzung](#kontakt-und-wissenschaftliche-nutzung)
+<!-- readme-navigation:end -->
+
 ## Über mich
 
 Ich bin Ugwiyeon Lee (이우귀연, Lyul Lee), tätig bei der Korea Gas Safety Corporation in der Republik Korea. Ich entwickle wissenschaftliche Software an der Schnittstelle von Chemieingenieurwesen, Prozesssicherheit und rechnergestützter Forschung. Meine Projekte behandeln dynamische Wasserstoffanlagen, Freisetzungsquellen, Flüssigwasserstofflachen, Ausbreitung, Brände, dokumentengestützte Assistenz, atomare Wasserstoffenergetik und Quantenmethoden. Explizite Annahmen, Massen- und Energiebilanzen, numerische Konvergenz, unabhängige Experimentvergleiche und Datenherkunft stehen im Mittelpunkt. Softwareverifikation, physikalische Validierung und Messungen auf Quantenhardware werden getrennt bewertet.

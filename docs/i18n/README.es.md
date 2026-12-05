@@ -6,6 +6,14 @@
 
 [Sitio de investigación](https://lyullee.github.io/) · [GitHub](https://github.com/lyullee) · [Google Scholar](https://scholar.google.com/citations?user=WZn0QQwAAAAJ) · [Correo principal](mailto:lyullee@gmail.com) · [Correo secundario](mailto:lyullee@kgs.or.kr)
 
+<!-- readme-navigation:start -->
+**En esta página**
+
+[Sobre mí](#sobre-mí)
+[Nuevas aplicaciones públicas](#nuevas-aplicaciones-públicas) · [Proyectos](#proyectos)
+[Contacto y uso científico](#contacto-y-uso-científico)
+<!-- readme-navigation:end -->
+
 ## Sobre mí
 
 Soy Ugwiyeon Lee (이우귀연, Lyul Lee), de Korea Gas Safety Corporation, en la República de Corea. Desarrollo software científico en la intersección de la ingeniería química, la seguridad de procesos y la investigación computacional. Trabajo con equipos de hidrógeno, términos fuente, charcos de hidrógeno líquido, dispersión e incendios, asistentes documentales, energética atómica del hidrógeno y métodos cuánticos. Priorizo supuestos físicos explícitos, balances de masa y energía, convergencia, comparación experimental independiente y procedencia de datos. Distingo la verificación del software, la validación física y las mediciones en hardware cuántico.

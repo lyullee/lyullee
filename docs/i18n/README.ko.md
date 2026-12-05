@@ -6,6 +6,14 @@
 
 [연구 홈페이지](https://lyullee.github.io/) · [GitHub](https://github.com/lyullee) · [Google Scholar](https://scholar.google.com/citations?user=WZn0QQwAAAAJ) · [주 이메일](mailto:lyullee@gmail.com) · [보조 이메일](mailto:lyullee@kgs.or.kr)
 
+<!-- readme-navigation:start -->
+**이 문서에서**
+
+[소개](#소개)
+[새 공개 응용 프로그램](#새-공개-응용-프로그램) · [프로젝트](#프로젝트)
+[연락 및 연구 활용](#연락-및-연구-활용)
+<!-- readme-navigation:end -->
+
 ## 소개
 
 저는 한국가스안전공사 소속 이우귀연(Ugwiyeon Lee, Lyul Lee)입니다. 화학공학·공정안전·전산 연구의 접점에서 과학 소프트웨어를 개발합니다. 수소 설비 동특성, 누출원·풀·확산·화재, 문서 기반 안전 지식, 원자 규모 수소 물성 및 양자계산 방법을 연구합니다. 물리적 가정, 질량·에너지 수지, 수치 수렴, 독립 실험 비교와 데이터 출처를 명확히 남기는 것을 중요하게 생각합니다. 구현 검증과 물리 검증, 고전 계산과 실제 QPU 결과를 구분합니다.
