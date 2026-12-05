@@ -22,7 +22,7 @@ Weitere Themen sind Ammoniakversorgung, dynamische PSA/VPSA-Trennung sowie zeita
 
 Hinzugekommen sind Prozessüberwachung, menschliche Zuverlässigkeit, risikobasierte Inspektion sowie Biomethan-TEA und partielle Umweltbilanzierung.
 
-> Lokalisierter Leitfaden zum englischen Haupt-README mit Zielen, Funktionen und Evidenzgrenzen aller 37 Projekte. Technische Einzelheiten stehen im englischen Text und in den Repositories. Prüfdatum: 2026-12-04; Validierungsrechnungen wurden für diese Profiländerung nicht unabhängig wiederholt.
+> Lokalisierter Leitfaden zum englischen Haupt-README mit Zielen, Funktionen und Evidenzgrenzen aller 37 Projekte. Technische Einzelheiten stehen im englischen Text und in den Repositories. Prüfdatum: 2026-12-05; Validierungsrechnungen wurden für diese Profiländerung nicht unabhängig wiederholt.
 
 ## Neue öffentliche Anwendungen
 
@@ -113,6 +113,8 @@ Version 0.1.3 enthält die Webüberwachung und Fernbedienung im Python-Paket und
 ### [lh2dt_models](https://github.com/lyullee/lh2dt_models)
 
 Python-Bibliothek für kombinierbare LH₂-Komponenten mit expliziten thermodynamischen Zuständen und Massen-/Energieflüssen: Tanks, Rohre, Ventile, Pumpen und Verdampfer. Stationäre/dynamische Netze, Sensor-/HART-Beobachtungen und öffentliche Benchmarks. Validierung gilt komponentenbezogen; lh2dt_models unterstützt auch den Import lh2dt.
+
+Der Quellcode-Tag v0.2.1 enthält eine optionale schichtweise Tankintegration mit Massen- und Energiebilanzprüfungen, Optionen zur Wandwärmeübertragung sowie Korrekturen für Sättigungsendpunkte in CoolProp 8.1 und die radial-axiale Volumenbilanz. Die Upstream-CI war erfolgreich. Der Schichtvergleich nutzt synthetische Eingaben. Die Genauigkeit von Druckprognosen erfordert eine separate Prüfung mit zurückgehaltenen Beobachtungsdaten. Bei der Prüfung war 0.1.1 die aktuelle PyPI-Version. [Quellcode-Änderungen](https://github.com/lyullee/lh2dt_models/blob/v0.2.1/CHANGELOG.md) · [CI](https://github.com/lyullee/lh2dt_models/actions/runs/47498092995)
 
 ### [prism](https://github.com/lyullee/prism)
 

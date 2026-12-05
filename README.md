@@ -138,6 +138,7 @@ Composable, first-principles liquid-hydrogen equipment and process-network model
 - **Capabilities:** storage tanks, cryogenic heat transfer, valves, pipes, vaporizers, reliquefiers, pumps, compressors, vent stacks and instrumentation.
 - **Architecture:** property packages, two-port components, links, networks and a sensor/HART observation layer; public-reference benchmarks, observation-loading and blind-validation documentation.
 - **Use:** engineering studies, digital-twin prototyping and model-in-the-loop work. The distribution is `lh2dt_models`, with `lh2dt` and `lh2dt_models` import namespaces. Validation remains specific to each component and benchmark.
+- Tagged source v0.2.1 includes opt-in layered tank integration with mass and energy checks, wall heat-transfer options, and fixes for CoolProp 8.1 saturation endpoints and radial-axial volume closure. Upstream CI passed. The layered comparison uses synthetic inputs; pressure prediction accuracy requires separate evaluation against held-out observations. PyPI still lists 0.1.1 at this review. [Source changes](https://github.com/lyullee/lh2dt_models/blob/v0.2.1/CHANGELOG.md) · [CI](https://github.com/lyullee/lh2dt_models/actions/runs/47498092995)
 
 ### [prism](https://github.com/lyullee/prism)
 
@@ -417,4 +418,4 @@ For research collaboration, hydrogen-safety modelling or scientific-software dis
 
 Consult each repository's licence, citation metadata/DOI, data policy and validation record before reuse. The descriptions here preserve the repositories' stated research boundaries; they do not independently certify safety-related outputs.
 
-<sub>Public-repository review: 2026-12-04 · 37 research projects + profile and website repositories (39 public repositories).</sub>
+<sub>Public-repository review: 2026-12-05 · 37 research projects + profile and website repositories (39 public repositories).</sub>
