@@ -22,7 +22,7 @@ Mes travaux couvrent aussi la présélection des systèmes d’ammoniac, la sép
 
 Mes outils couvrent désormais aussi la surveillance des procédés, la fiabilité humaine, l’inspection fondée sur le risque et la TEA/comptabilité environnementale partielle du biométhane.
 
-> Guide localisé du README principal en anglais : objectifs, fonctions et limites des preuves pour 37 projets. Les détails techniques figurent dans la version anglaise et les dépôts. Revue : 2026-12-05 ; les calculs de validation n’ont pas été réexécutés indépendamment pour cette mise à jour.
+> Guide localisé du README principal en anglais : objectifs, fonctions et limites des preuves pour 37 projets. Les détails techniques figurent dans la version anglaise et les dépôts. Revue : 2026-12-06 ; les calculs de validation n’ont pas été réexécutés indépendamment pour cette mise à jour.
 
 ## Nouvelles applications publiques
 
@@ -114,7 +114,7 @@ La version 0.1.3 inclut la supervision web et la télécommande dans le paquet P
 
 Bibliothèque Python de composants LH₂ composables, avec états thermodynamiques et flux de masse/énergie explicites : réservoirs, conduites, vannes, pompes et vaporiseurs. Réseaux stationnaires/dynamiques, observations capteurs/HART et références publiques ; validation propre à chaque composant. Distribution lh2dt_models, import lh2dt également disponible.
 
-Le code étiqueté v0.2.1 comprend une intégration par couches facultative avec contrôle des bilans de masse et d’énergie, des options de transfert thermique à la paroi et des correctifs pour les extrémités de saturation dans CoolProp 8.1 et la fermeture du bilan volumique radial-axial. La CI amont a réussi. La comparaison utilise des entrées synthétiques ; la précision des prévisions de pression reste à évaluer sur des observations réservées. PyPI affichait encore 0.1.1 lors de la revue. [Modifications du code](https://github.com/lyullee/lh2dt_models/blob/v0.2.1/CHANGELOG.md) · [CI](https://github.com/lyullee/lh2dt_models/actions/runs/47498092995)
+Le code étiqueté v0.2.1 comprend une intégration par couches facultative avec contrôle des bilans de masse et d’énergie, des options de transfert thermique à la paroi et des correctifs pour les extrémités de saturation dans CoolProp 8.1 et la fermeture du bilan volumique radial-axial. La CI amont a réussi. La comparaison utilise des entrées synthétiques ; la précision des prévisions de pression reste à évaluer sur des observations réservées. La version 0.2.1 est publiée sur PyPI et GitHub. Le DOI Zenodo identifie l’archive du code source de cette version. [PyPI 0.2.1](https://pypi.org/project/lh2dt-models/0.2.1/) · [GitHub v0.2.1](https://github.com/lyullee/lh2dt_models/releases/tag/v0.2.1) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24864771) [Modifications du code](https://github.com/lyullee/lh2dt_models/blob/v0.2.1/CHANGELOG.md) · [CI](https://github.com/lyullee/lh2dt_models/actions/runs/47498092995)
 
 ### [prism](https://github.com/lyullee/prism)
 

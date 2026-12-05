@@ -22,7 +22,7 @@
 
 近期工具还扩展到过程异常监测、人因可靠性、风险检验及生物甲烷TEA与部分环境核算。
 
-> 本页是英文主 README 的本地化项目指南，概述37个项目的目标、功能和证据边界。详细技术信息请参阅英文主页和各项目仓库。审查日期：2026-12-05；此次简介更新未独立重新运行验证计算。
+> 本页是英文主 README 的本地化项目指南，概述37个项目的目标、功能和证据边界。详细技术信息请参阅英文主页和各项目仓库。审查日期：2026-12-06；此次简介更新未独立重新运行验证计算。
 
 ## 新增公开应用
 
@@ -114,7 +114,7 @@ Hydrogen Lab 0.1.1 结合 ASE 与 MACE 或 CHGNet，计算铁和钢中的氢扩�
 
 用热力学状态及质量、能量流组合液氢储罐、管道、阀门、泵和汽化器的Python库。支持稳态/动态网络、传感器/HART观测及公开基准。验证按组件划定；发行名为lh2dt_models，同时支持lh2dt导入。
 
-源码标签 v0.2.1 包含可选的分层储罐积分、质量与能量平衡检查及壁面传热选项，并修复 CoolProp 8.1 饱和端点和径向–轴向体积闭合问题。上游 CI 已通过。分层对比采用合成输入，压力预测精度仍需用留出的观测数据单独评估。审查时 PyPI 最新版为 0.1.1。 [源码变更](https://github.com/lyullee/lh2dt_models/blob/v0.2.1/CHANGELOG.md) · [CI](https://github.com/lyullee/lh2dt_models/actions/runs/47498092995)
+源码标签 v0.2.1 包含可选的分层储罐积分、质量与能量平衡检查及壁面传热选项，并修复 CoolProp 8.1 饱和端点和径向–轴向体积闭合问题。上游 CI 已通过。分层对比采用合成输入，压力预测精度仍需用留出的观测数据单独评估。0.2.1 已在 PyPI 和 GitHub Releases 发布。Zenodo DOI 标识此版本的源码存档。 [PyPI 0.2.1](https://pypi.org/project/lh2dt-models/0.2.1/) · [GitHub v0.2.1](https://github.com/lyullee/lh2dt_models/releases/tag/v0.2.1) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24864771) [源码变更](https://github.com/lyullee/lh2dt_models/blob/v0.2.1/CHANGELOG.md) · [CI](https://github.com/lyullee/lh2dt_models/actions/runs/47498092995)
 
 ### [prism](https://github.com/lyullee/prism)
 
