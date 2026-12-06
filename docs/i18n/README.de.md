@@ -22,9 +22,13 @@ Weitere Themen sind Ammoniakversorgung, dynamische PSA/VPSA-Trennung sowie zeita
 
 Hinzugekommen sind Prozessüberwachung, menschliche Zuverlässigkeit, risikobasierte Inspektion sowie Biomethan-TEA und partielle Umweltbilanzierung.
 
-> Lokalisierter Leitfaden zum englischen Haupt-README mit Zielen, Funktionen und Evidenzgrenzen aller 37 Projekte. Technische Einzelheiten stehen im englischen Text und in den Repositories. Prüfdatum: 2026-12-06; Validierungsrechnungen wurden für diese Profiländerung nicht unabhängig wiederholt.
+> Lokalisierter Leitfaden zum englischen Haupt-README mit Zielen, Funktionen und Evidenzgrenzen aller 39 Projekte. Technische Einzelheiten stehen im englischen Text und in den Repositories. Prüfdatum: 2026-12-06; Validierungsrechnungen wurden für diese Profiländerung nicht unabhängig wiederholt.
 
 ## Neue öffentliche Anwendungen
+
+### [pressure-vessel-core](https://github.com/lyullee/pressure-vessel-core)
+
+MIT-lizenzierte Python-Bibliothek mit 37 ausgewählten Berechnungen und Nachweisprüfungen zu ASME BPVC Section VIII, Division 1 (2017). Materialdaten, Diagrammwerte und Prüfkriterien sind bereitzustellen. Das GitHub-Wheel v0.1.0 bestand laut Projektbericht sieben synthetische Tests und zwei README-Beispiele unter Python 3.12 und 3.14. Direkte Vergleiche mit den Außendruckdiagrammen von 2017 und UG-84-Berichten für einzelne Proben lagen außerhalb der Prüfung. [v0.1.0](https://github.com/lyullee/pressure-vessel-core/releases/tag/v0.1.0)
 
 ### [piping-core](https://github.com/lyullee/piping-core)
 
@@ -123,6 +127,10 @@ PRISM verbindet Prozesszustand, HAZOP-Abweichungen, literaturgestützte Anfangsh
 ### [prism-dynasense](https://github.com/lyullee/prism-dynasense)
 
 PRISM-DynaSense berechnet lokal Druckwasserstofffreisetzung, verzögerte Zündung, vorgeschaltete Absperrung, nachgelagerte Restfreisetzung und Wärmeexposition. PRISM-Dosis/Probit und direkte SALib-Sobol-Analyse liefern Rohstichproben, Konvergenz, Hashes und ein Offline-Dashboard. Eingaben werden per JSON/CLI geändert. Ein Stoff und Szenario, ohne Anspruch auf jährliches Anlagenrisiko oder experimentelle Validierung.
+
+### [ress-ammonia-safety-portfolios](https://github.com/lyullee/ress-ammonia-safety-portfolios)
+
+Archiv unter CC BY 4.0 mit drei aggregierten Tabellen und fünf Abbildungen einer Sicherheitsstudie zur Ammoniakversorgung. Es vergleicht die Abdeckung des Risikoziels und modellierte 20-Jahres-Kosten für unterschiedlich große Portfolios unter den Studienannahmen. Alle acht Prüfsummen stimmen überein. Eingabedaten und Code für einen erneuten Modelllauf sind von dieser Veröffentlichung ausgenommen. [v1.0.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.0.0)
 
 ### [ammonia-supply-risk](https://github.com/lyullee/ammonia-supply-risk)
 

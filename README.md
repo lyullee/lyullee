@@ -27,20 +27,26 @@ I focus on **traceable scientific computing**: mass and energy accounting, numer
 
 ## Project guide
 
-This profile covers **37 research/software projects**, grouped by purpose. Together with the profile and website repositories, the account has 39 public repositories at the review date. Project descriptions follow their public documentation; their validation results have not been independently rerun for this profile update.
+This profile covers **39 research/software projects**, grouped by purpose. Together with the profile and website repositories, the account has 41 public repositories at the review date. Project descriptions follow their public documentation; their validation results have not been independently rerun for this profile update.
 
 | Area | Projects |
 | --- | --- |
-| Process simulation and risk integration | monitoring-diagnostics-toolkit · plantdesign-toolkit · rotorvibe · pipeline-safety-toolkit · h2physics · hydrogen-station-sim · lh2dt_models · prism · prism-dynasense · psa-dyna · process-monitoring-toolkit · process-risk-consequence-toolkit · lh2-process-simulator · pha-core-public · piping-core |
+| Process simulation and risk integration | monitoring-diagnostics-toolkit · plantdesign-toolkit · rotorvibe · pipeline-safety-toolkit · h2physics · hydrogen-station-sim · lh2dt_models · prism · prism-dynasense · psa-dyna · process-monitoring-toolkit · process-risk-consequence-toolkit · lh2-process-simulator · pha-core-public · piping-core · pressure-vessel-core |
 | Safety knowledge systems | saga-py · saga-sts |
 | Release sources and dispersion | plumeswift · slabx · slabx-lh2 · degadisx · degali · lh2poolx · DynamicLH2PoolX |
 | Fire and storage-tank analysis | pifira · lh2-psv-tno-risk · lpg-fire-simulator |
-| Ammonia supply-system screening | ammonia-supply-risk |
+| Ammonia supply-system screening | ammonia-supply-risk · ress-ammonia-safety-portfolios |
 | Human reliability and risk-based inspection | human-reliability-toolkit · api581-risk-analysis |
 | Bioenergy and sustainability | adm1-tea-lca |
 | Materials and quantum methods | hydrogen-mlip-md · materials-corrosion-toolkit · hydrogen-local-energetics · qsafety-qae · psa-qae-resource-audit · nbcp-magnetocaloric-quantum-spectral-flow |
 
 ## New public applications
+
+### [pressure-vessel-core](https://github.com/lyullee/pressure-vessel-core)
+
+MIT-licensed Python library for 37 selected calculations and evidence checks tied to ASME BPVC Section VIII, Division 1 (2017). Material data, chart readings and test criteria are supplied by the caller.
+
+The v0.1.0 GitHub wheel passed seven synthetic tests and both README examples in the upstream release checks on Python 3.12 and 3.14. Direct comparisons with the 2017 external-pressure charts and specimen-level UG-84 reports remain outside that verification. [v0.1.0](https://github.com/lyullee/pressure-vessel-core/releases/tag/v0.1.0)
 
 ### [piping-core](https://github.com/lyullee/piping-core)
 
@@ -284,6 +290,12 @@ A research record and lightweight post-processing package linking LH₂ tank sel
 
 ## Ammonia supply-system screening
 
+### [ress-ammonia-safety-portfolios](https://github.com/lyullee/ress-ammonia-safety-portfolios)
+
+CC BY 4.0 archive of three aggregate tables and five figures from a modeled ammonia supply safety study. It compares risk-target coverage and modeled 20-year costs for different portfolio sizes under the study assumptions.
+
+All eight outputs match the published checksums. The archive provides results for inspection; reproducing the model requires inputs and code that are outside this release. [v1.0.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.0.0)
+
 ### [ammonia-supply-risk](https://github.com/lyullee/ammonia-supply-risk)
 
 A compact Python package publishing the reproducible core screening examples from an ammonia supply-system study.
@@ -418,4 +430,4 @@ For research collaboration, hydrogen-safety modelling or scientific-software dis
 
 Consult each repository's licence, citation metadata/DOI, data policy and validation record before reuse. The descriptions here preserve the repositories' stated research boundaries; they do not independently certify safety-related outputs.
 
-<sub>Public-repository review: 2026-12-06 · 37 research projects + profile and website repositories (39 public repositories).</sub>
+<sub>Public-repository review: 2026-12-06 · 39 research projects + profile and website repositories (41 public repositories).</sub>

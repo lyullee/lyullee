@@ -22,9 +22,13 @@
 
 최근에는 공정 이상 탐지, 인적 신뢰도, 위험기반검사와 바이오메탄 TEA·부분 환경 회계까지 연구 도구를 확장하고 있습니다.
 
-> 이 페이지는 영어 메인 README의 현지화된 프로젝트 안내입니다. 37개 프로젝트의 목적·기능·근거 범위를 요약하며 상세 기술 설명은 영어 메인과 각 저장소에서 확인할 수 있습니다. 검토일: 2026-12-06. 이번 프로필 수정에서 검증 계산을 독립적으로 재실행하지 않았습니다.
+> 이 페이지는 영어 메인 README의 현지화된 프로젝트 안내입니다. 39개 프로젝트의 목적·기능·근거 범위를 요약하며 상세 기술 설명은 영어 메인과 각 저장소에서 확인할 수 있습니다. 검토일: 2026-12-06. 이번 프로필 수정에서 검증 계산을 독립적으로 재실행하지 않았습니다.
 
 ## 새 공개 응용 프로그램
+
+### [pressure-vessel-core](https://github.com/lyullee/pressure-vessel-core)
+
+ASME BPVC Section VIII, Division 1(2017)의 일부 계산과 근거 확인을 위한 MIT 라이선스 Python 라이브러리입니다. 지원 선택자는 37개이며 재료 데이터·도표 판독값·시험 기준은 사용자가 제공합니다. GitHub에 공개된 v0.1.0 wheel은 원본 배포 검증에서 Python 3.12와 3.14로 합성 테스트 7개와 README 예제 2개를 통과했습니다. 2017년 외압 도표와 UG-84 시험편별 보고서의 직접 비교는 검증 범위 밖입니다. [v0.1.0](https://github.com/lyullee/pressure-vessel-core/releases/tag/v0.1.0)
 
 ### [piping-core](https://github.com/lyullee/piping-core)
 
@@ -123,6 +127,10 @@ Process Risk Integration and Scenario Modeling은 공정 상태·HAZOP 편차·�
 ### [prism-dynasense](https://github.com/lyullee/prism-dynasense)
 
 PRISM-DynaSense는 가압 수소 방출→지연 점화→상류 격리→하류 잔류 방출→열 노출을 시간에 따라 계산하는 로컬 연구 도구입니다. PRISM 열량·probit 함수와 SALib 직접 모델 Sobol 분석을 결합해 원시 표본·수렴 진단·해시·오프라인 대시보드를 내보냅니다. 대시보드는 결과 뷰어이며 입력은 JSON/CLI로 변경합니다. 단일 물질·시나리오의 조건부 영향 계산으로 연간 시설 위험이나 실험 검증을 뜻하지 않습니다.
+
+### [ress-ammonia-safety-portfolios](https://github.com/lyullee/ress-ammonia-safety-portfolios)
+
+암모니아 공급 안전 연구의 집계표 3개와 그림 5개를 제공하는 CC BY 4.0 아카이브입니다. 연구 가정 아래 포트폴리오 규모별 위험 목표 충족 범위와 모형의 20년 비용을 비교합니다. 결과물 8개의 체크섬이 공개 명세와 일치했습니다. 모형을 재실행하는 데 필요한 입력과 코드는 이 공개본 범위 밖입니다. [v1.0.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.0.0)
 
 ### [ammonia-supply-risk](https://github.com/lyullee/ammonia-supply-risk)
 

@@ -22,9 +22,13 @@
 
 近期工具还扩展到过程异常监测、人因可靠性、风险检验及生物甲烷TEA与部分环境核算。
 
-> 本页是英文主 README 的本地化项目指南，概述37个项目的目标、功能和证据边界。详细技术信息请参阅英文主页和各项目仓库。审查日期：2026-12-06；此次简介更新未独立重新运行验证计算。
+> 本页是英文主 README 的本地化项目指南，概述39个项目的目标、功能和证据边界。详细技术信息请参阅英文主页和各项目仓库。审查日期：2026-12-06；此次简介更新未独立重新运行验证计算。
 
 ## 新增公开应用
+
+### [pressure-vessel-core](https://github.com/lyullee/pressure-vessel-core)
+
+采用 MIT 许可的 Python 库，针对 ASME BPVC 第 VIII 卷第 1 分册（2017 年版）提供 37 项选定计算与证据检查。材料数据、图表读数和试验准则由调用者提供。GitHub 发布的 v0.1.0 wheel 在上游验收中使用 Python 3.12 和 3.14，通过七项合成测试与两个 README 示例。2017 年版外压图表和 UG-84 试样级报告的直接对比超出该验证范围。 [v0.1.0](https://github.com/lyullee/pressure-vessel-core/releases/tag/v0.1.0)
 
 ### [piping-core](https://github.com/lyullee/piping-core)
 
@@ -123,6 +127,10 @@ PRISM连接过程状态、HAZOP偏差、文献初始事件频率、释放历程�
 ### [prism-dynasense](https://github.com/lyullee/prism-dynasense)
 
 PRISM-DynaSense是本地研究工具，计算加压氢气释放、延迟点火、上游隔离、下游残余释放和热暴露。结合PRISM热剂量/probit函数与SALib直接模型Sobol分析，导出原始样本、收敛诊断、哈希和离线仪表板。仪表板只读，需修改JSON并重新运行CLI；单一物质与情景的条件影响并非年设施风险或实验验证。
+
+### [ress-ammonia-safety-portfolios](https://github.com/lyullee/ress-ammonia-safety-portfolios)
+
+以 CC BY 4.0 发布氨供应安全建模研究的三张汇总表和五幅图。按研究假设比较不同组合规模的风险目标覆盖率与模型估算的 20 年成本。八项成果均与公开校验和一致。重新运行模型所需的输入和代码不在本次发布范围内。 [v1.0.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.0.0)
 
 ### [ammonia-supply-risk](https://github.com/lyullee/ammonia-supply-risk)
 

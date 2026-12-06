@@ -22,9 +22,13 @@
 
 プロセス異常監視、人間信頼性、リスクベース検査、バイオメタンTEAと部分環境会計にも研究を拡張しています。
 
-> 英語版メインREADMEをもとにした各言語向けガイドです。37プロジェクトの目的・機能・根拠の範囲を要約しています。詳細は英語版と各リポジトリをご参照ください。確認日：2026-12-06。今回の更新では検証計算を独立に再実行していません。
+> 英語版メインREADMEをもとにした各言語向けガイドです。39プロジェクトの目的・機能・根拠の範囲を要約しています。詳細は英語版と各リポジトリをご参照ください。確認日：2026-12-06。今回の更新では検証計算を独立に再実行していません。
 
 ## 新しい公開アプリケーション
+
+### [pressure-vessel-core](https://github.com/lyullee/pressure-vessel-core)
+
+ASME BPVC Section VIII, Division 1（2017 年版）の一部を対象に、37 種類の計算と根拠確認を提供する MIT ライセンスの Python ライブラリです。材料データ、線図の読取値、試験基準は利用者が入力します。GitHub の v0.1.0 wheel は上流の Python 3.12・3.14 で合成試験 7 件と README 例 2 件を通過しました。2017 年版の外圧線図と UG-84 の試験片別報告との直接比較は検証対象外です。 [v0.1.0](https://github.com/lyullee/pressure-vessel-core/releases/tag/v0.1.0)
 
 ### [piping-core](https://github.com/lyullee/piping-core)
 
@@ -123,6 +127,10 @@ PRISMはプロセス状態、HAZOP偏差、文献に基づく起因事象頻度�
 ### [prism-dynasense](https://github.com/lyullee/prism-dynasense)
 
 PRISM-DynaSenseは加圧水素放出、遅延着火、上流隔離、下流残留放出、熱曝露を時系列で計算するローカル研究ツールです。PRISM熱用量/probitとSALibの直接モデルSobol解析で、生標本・収束診断・ハッシュ・オフライン画面を出力します。画面は結果ビューアで入力変更はJSON/CLIです。単一物質・シナリオの条件付き影響であり年間施設リスクや実験検証ではありません。
+
+### [ress-ammonia-safety-portfolios](https://github.com/lyullee/ress-ammonia-safety-portfolios)
+
+アンモニア供給の安全性を扱うモデル研究の集計表 3 点と図 5 点を収録した CC BY 4.0 のアーカイブです。研究の仮定に基づき、対策の組合せ規模別にリスク目標の達成範囲とモデル上の 20 年費用を比較します。8 点のチェックサムは公開値と一致しました。モデルの再実行に必要な入力とコードは公開範囲外です。 [v1.0.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.0.0)
 
 ### [ammonia-supply-risk](https://github.com/lyullee/ammonia-supply-risk)
 

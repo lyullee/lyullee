@@ -22,9 +22,13 @@ También trabajo en cribado de suministro de amoníaco, separación dinámica PS
 
 Mis herramientas incluyen también monitoreo de procesos, fiabilidad humana, inspección basada en riesgo y TEA/contabilidad ambiental parcial del biometano.
 
-> Guía localizada del README principal en inglés: objetivos, funciones y límites de la evidencia de los 37 proyectos. Los detalles técnicos están en la versión inglesa y en cada repositorio. Revisión: 2026-12-06; no se repitieron de forma independiente los cálculos de validación para esta actualización.
+> Guía localizada del README principal en inglés: objetivos, funciones y límites de la evidencia de los 39 proyectos. Los detalles técnicos están en la versión inglesa y en cada repositorio. Revisión: 2026-12-06; no se repitieron de forma independiente los cálculos de validación para esta actualización.
 
 ## Nuevas aplicaciones públicas
+
+### [pressure-vessel-core](https://github.com/lyullee/pressure-vessel-core)
+
+Biblioteca Python con licencia MIT para 37 cálculos y comprobaciones de evidencia seleccionados de ASME BPVC Sección VIII, División 1 (2017). El usuario aporta datos de materiales, lecturas de gráficos y criterios de ensayo. El wheel v0.1.0 de GitHub superó siete pruebas sintéticas y dos ejemplos del README en Python 3.12 y 3.14 según el registro original. La verificación excluye comparaciones directas con gráficos de presión externa de 2017 e informes UG-84 por probeta. [v0.1.0](https://github.com/lyullee/pressure-vessel-core/releases/tag/v0.1.0)
 
 ### [piping-core](https://github.com/lyullee/piping-core)
 
@@ -123,6 +127,10 @@ PRISM conecta estado del proceso, desviaciones HAZOP, frecuencias bibliográfica
 ### [prism-dynasense](https://github.com/lyullee/prism-dynasense)
 
 PRISM-DynaSense calcula localmente liberación de hidrógeno presurizado, ignición retardada, aislamiento aguas arriba, descarga residual aguas abajo y exposición térmica. Combina dosis/probit de PRISM y Sobol directo de SALib con muestras, convergencia, hashes y panel sin conexión. Las entradas cambian mediante JSON/CLI; admite una sustancia y escenario, sin afirmar riesgo anual de instalación ni validación experimental.
+
+### [ress-ammonia-safety-portfolios](https://github.com/lyullee/ress-ammonia-safety-portfolios)
+
+Archivo CC BY 4.0 con tres tablas agregadas y cinco figuras de un estudio sobre seguridad del suministro de amoníaco. Compara la cobertura del objetivo de riesgo y los costes modelados a 20 años por tamaño de cartera, bajo los supuestos del estudio. Las ocho sumas de comprobación coinciden. Las entradas y el código para volver a ejecutar el modelo quedan fuera de esta publicación. [v1.0.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.0.0)
 
 ### [ammonia-supply-risk](https://github.com/lyullee/ammonia-supply-risk)
 
