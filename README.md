@@ -46,7 +46,7 @@ This profile covers **39 research/software projects**, grouped by purpose. Toget
 
 MIT-licensed Python library for 37 selected calculations and evidence checks tied to ASME BPVC Section VIII, Division 1 (2017). Material data, chart readings and test criteria are supplied by the caller.
 
-The v0.1.0 GitHub wheel passed seven synthetic tests and both README examples in the upstream release checks on Python 3.12 and 3.14. Direct comparisons with the 2017 external-pressure charts and specimen-level UG-84 reports remain outside that verification. [v0.1.0](https://github.com/lyullee/pressure-vessel-core/releases/tag/v0.1.0)
+The v0.1.0 GitHub wheel passed seven synthetic tests and both README examples in the upstream release checks on Python 3.12 and 3.14. Direct comparisons with the 2017 external-pressure charts and specimen-level UG-84 reports remain outside that verification. [v0.1.0](https://github.com/lyullee/pressure-vessel-core/releases/tag/v0.1.0) Version 0.1.0 is also available on PyPI, with a versioned source archive on Zenodo. [PyPI 0.1.0](https://pypi.org/project/pressure-vessel-core/0.1.0/) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24891668)
 
 ### [piping-core](https://github.com/lyullee/piping-core)
 
@@ -430,4 +430,4 @@ For research collaboration, hydrogen-safety modelling or scientific-software dis
 
 Consult each repository's licence, citation metadata/DOI, data policy and validation record before reuse. The descriptions here preserve the repositories' stated research boundaries; they do not independently certify safety-related outputs.
 
-<sub>Public-repository review: 2026-12-06 · 39 research projects + profile and website repositories (41 public repositories).</sub>
+<sub>Public-repository review: 2026-12-07 · 39 research projects + profile and website repositories (41 public repositories).</sub>

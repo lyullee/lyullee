@@ -22,13 +22,13 @@ Mes travaux couvrent aussi la présélection des systèmes d’ammoniac, la sép
 
 Mes outils couvrent désormais aussi la surveillance des procédés, la fiabilité humaine, l’inspection fondée sur le risque et la TEA/comptabilité environnementale partielle du biométhane.
 
-> Guide localisé du README principal en anglais : objectifs, fonctions et limites des preuves pour 39 projets. Les détails techniques figurent dans la version anglaise et les dépôts. Revue : 2026-12-06 ; les calculs de validation n’ont pas été réexécutés indépendamment pour cette mise à jour.
+> Guide localisé du README principal en anglais : objectifs, fonctions et limites des preuves pour 39 projets. Les détails techniques figurent dans la version anglaise et les dépôts. Revue : 2026-12-07 ; les calculs de validation n’ont pas été réexécutés indépendamment pour cette mise à jour.
 
 ## Nouvelles applications publiques
 
 ### [pressure-vessel-core](https://github.com/lyullee/pressure-vessel-core)
 
-Bibliothèque Python sous licence MIT couvrant 37 calculs et contrôles de justificatifs sélectionnés de l’ASME BPVC Section VIII, Division 1 (2017). Les données de matériaux, lectures d’abaques et critères d’essai viennent de l’utilisateur. Le wheel GitHub v0.1.0 a passé sept tests synthétiques et deux exemples du README sous Python 3.12 et 3.14 selon le rapport amont. La vérification exclut les comparaisons directes aux abaques de pression externe de 2017 et aux rapports UG-84 par éprouvette. [v0.1.0](https://github.com/lyullee/pressure-vessel-core/releases/tag/v0.1.0)
+Bibliothèque Python sous licence MIT couvrant 37 calculs et contrôles de justificatifs sélectionnés de l’ASME BPVC Section VIII, Division 1 (2017). Les données de matériaux, lectures d’abaques et critères d’essai viennent de l’utilisateur. Le wheel GitHub v0.1.0 a passé sept tests synthétiques et deux exemples du README sous Python 3.12 et 3.14 selon le rapport amont. La vérification exclut les comparaisons directes aux abaques de pression externe de 2017 et aux rapports UG-84 par éprouvette. [v0.1.0](https://github.com/lyullee/pressure-vessel-core/releases/tag/v0.1.0) La version 0.1.0 est également disponible sur PyPI et son code source est archivé sur Zenodo. [PyPI 0.1.0](https://pypi.org/project/pressure-vessel-core/0.1.0/) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24891668)
 
 ### [piping-core](https://github.com/lyullee/piping-core)
 

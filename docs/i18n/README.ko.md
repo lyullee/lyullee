@@ -22,13 +22,13 @@
 
 최근에는 공정 이상 탐지, 인적 신뢰도, 위험기반검사와 바이오메탄 TEA·부분 환경 회계까지 연구 도구를 확장하고 있습니다.
 
-> 이 페이지는 영어 메인 README의 현지화된 프로젝트 안내입니다. 39개 프로젝트의 목적·기능·근거 범위를 요약하며 상세 기술 설명은 영어 메인과 각 저장소에서 확인할 수 있습니다. 검토일: 2026-12-06. 이번 프로필 수정에서 검증 계산을 독립적으로 재실행하지 않았습니다.
+> 이 페이지는 영어 메인 README의 현지화된 프로젝트 안내입니다. 39개 프로젝트의 목적·기능·근거 범위를 요약하며 상세 기술 설명은 영어 메인과 각 저장소에서 확인할 수 있습니다. 검토일: 2026-12-07. 이번 프로필 수정에서 검증 계산을 독립적으로 재실행하지 않았습니다.
 
 ## 새 공개 응용 프로그램
 
 ### [pressure-vessel-core](https://github.com/lyullee/pressure-vessel-core)
 
-ASME BPVC Section VIII, Division 1(2017)의 일부 계산과 근거 확인을 위한 MIT 라이선스 Python 라이브러리입니다. 지원 선택자는 37개이며 재료 데이터·도표 판독값·시험 기준은 사용자가 제공합니다. GitHub에 공개된 v0.1.0 wheel은 원본 배포 검증에서 Python 3.12와 3.14로 합성 테스트 7개와 README 예제 2개를 통과했습니다. 2017년 외압 도표와 UG-84 시험편별 보고서의 직접 비교는 검증 범위 밖입니다. [v0.1.0](https://github.com/lyullee/pressure-vessel-core/releases/tag/v0.1.0)
+ASME BPVC Section VIII, Division 1(2017)의 일부 계산과 근거 확인을 위한 MIT 라이선스 Python 라이브러리입니다. 지원 선택자는 37개이며 재료 데이터·도표 판독값·시험 기준은 사용자가 제공합니다. GitHub에 공개된 v0.1.0 wheel은 원본 배포 검증에서 Python 3.12와 3.14로 합성 테스트 7개와 README 예제 2개를 통과했습니다. 2017년 외압 도표와 UG-84 시험편별 보고서의 직접 비교는 검증 범위 밖입니다. [v0.1.0](https://github.com/lyullee/pressure-vessel-core/releases/tag/v0.1.0) 0.1.0은 PyPI에도 공개됐으며, Zenodo에서 이 버전의 소스 보존본을 인용할 수 있습니다. [PyPI 0.1.0](https://pypi.org/project/pressure-vessel-core/0.1.0/) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24891668)
 
 ### [piping-core](https://github.com/lyullee/piping-core)
 
