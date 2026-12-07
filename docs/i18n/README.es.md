@@ -22,13 +22,19 @@ También trabajo en cribado de suministro de amoníaco, separación dinámica PS
 
 Mis herramientas incluyen también monitoreo de procesos, fiabilidad humana, inspección basada en riesgo y TEA/contabilidad ambiental parcial del biometano.
 
-> Guía localizada del README principal en inglés: objetivos, funciones y límites de la evidencia de los 39 proyectos. Los detalles técnicos están en la versión inglesa y en cada repositorio. Revisión: 2026-12-07; no se repitieron de forma independiente los cálculos de validación para esta actualización.
+> Guía localizada del README principal en inglés: objetivos, funciones y límites de la evidencia de los 40 proyectos. Los detalles técnicos están en la versión inglesa y en cada repositorio. Revisión: 2026-12-07; no se repitieron de forma independiente los cálculos de validación para esta actualización.
 
 ## Nuevas aplicaciones públicas
 
 ### [pressure-vessel-core](https://github.com/lyullee/pressure-vessel-core)
 
 Biblioteca Python con licencia MIT para 37 cálculos y comprobaciones de evidencia seleccionados de ASME BPVC Sección VIII, División 1 (2017). El usuario aporta datos de materiales, lecturas de gráficos y criterios de ensayo. El wheel v0.1.0 de GitHub superó siete pruebas sintéticas y dos ejemplos del README en Python 3.12 y 3.14 según el registro original. La verificación excluye comparaciones directas con gráficos de presión externa de 2017 e informes UG-84 por probeta. [v0.1.0](https://github.com/lyullee/pressure-vessel-core/releases/tag/v0.1.0) La versión 0.1.0 también está disponible en PyPI y su código fuente está archivado en Zenodo. [PyPI 0.1.0](https://pypi.org/project/pressure-vessel-core/0.1.0/) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24891668)
+
+### [piping-core-h2](https://github.com/lyullee/piping-core-h2)
+
+Biblioteca Python 3.12+ con licencia MIT para cálculos independientes de presión, tensión y transferencia térmica en tuberías de hidrógeno. El catálogo ASME B31.12-2014 y el extractor opcional requieren datos autorizados que se suministran por separado.
+
+El registro para Windows con CPython 3.12 documenta 10 pruebas por vía de instalación, 1.099 enlaces del catálogo, 21 ciclos de guardado y lectura en SQLite y 136 resultados regenerados. Las comprobaciones abarcan el software y su reproducción. La aprobación de proyectos queda fuera del alcance. La versión candidata rc3 está disponible en GitHub y Zenodo. [GitHub v0.1.0rc3](https://github.com/lyullee/piping-core-h2/releases/tag/v0.1.0rc3) · [VERIFICATION.json](https://github.com/lyullee/piping-core-h2/releases/download/v0.1.0rc3/VERIFICATION.json) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24912200)
 
 ### [piping-core](https://github.com/lyullee/piping-core)
 

@@ -22,13 +22,19 @@
 
 近期工具还扩展到过程异常监测、人因可靠性、风险检验及生物甲烷TEA与部分环境核算。
 
-> 本页是英文主 README 的本地化项目指南，概述39个项目的目标、功能和证据边界。详细技术信息请参阅英文主页和各项目仓库。审查日期：2026-12-07；此次简介更新未独立重新运行验证计算。
+> 本页是英文主 README 的本地化项目指南，概述40个项目的目标、功能和证据边界。详细技术信息请参阅英文主页和各项目仓库。审查日期：2026-12-07；此次简介更新未独立重新运行验证计算。
 
 ## 新增公开应用
 
 ### [pressure-vessel-core](https://github.com/lyullee/pressure-vessel-core)
 
 采用 MIT 许可的 Python 库，针对 ASME BPVC 第 VIII 卷第 1 分册（2017 年版）提供 37 项选定计算与证据检查。材料数据、图表读数和试验准则由调用者提供。GitHub 发布的 v0.1.0 wheel 在上游验收中使用 Python 3.12 和 3.14，通过七项合成测试与两个 README 示例。2017 年版外压图表和 UG-84 试样级报告的直接对比超出该验证范围。 [v0.1.0](https://github.com/lyullee/pressure-vessel-core/releases/tag/v0.1.0) 0.1.0 也已在 PyPI 发布，Zenodo 提供该版本的源码存档。 [PyPI 0.1.0](https://pypi.org/project/pressure-vessel-core/0.1.0/) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24891668)
+
+### [piping-core-h2](https://github.com/lyullee/piping-core-h2)
+
+采用 MIT 许可的 Python 3.12+ 库，支持独立计算氢气管道的压力、应力和热效应。ASME B31.12-2014 目录及可选提取器需要另行提供经授权的参考数据。
+
+发布记录显示，在 Windows CPython 3.12 上，每种安装方式进行了 10 项独立测试，并核查了 1,099 个目录链接、21 次 SQLite 执行记录往返及 136 个输出的再生成。这些检查涵盖软件与复现流程，项目工程审批不在范围内。rc3 候选版已在 GitHub 和 Zenodo 公开。 [GitHub v0.1.0rc3](https://github.com/lyullee/piping-core-h2/releases/tag/v0.1.0rc3) · [VERIFICATION.json](https://github.com/lyullee/piping-core-h2/releases/download/v0.1.0rc3/VERIFICATION.json) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24912200)
 
 ### [piping-core](https://github.com/lyullee/piping-core)
 

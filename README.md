@@ -27,11 +27,11 @@ I focus on **traceable scientific computing**: mass and energy accounting, numer
 
 ## Project guide
 
-This profile covers **39 research/software projects**, grouped by purpose. Together with the profile and website repositories, the account has 41 public repositories at the review date. Project descriptions follow their public documentation; their validation results have not been independently rerun for this profile update.
+This profile covers **40 research/software projects**, grouped by purpose. Together with the profile and website repositories, the account has 42 public repositories at the review date. Project descriptions follow their public documentation; their validation results have not been independently rerun for this profile update.
 
 | Area | Projects |
 | --- | --- |
-| Process simulation and risk integration | monitoring-diagnostics-toolkit · plantdesign-toolkit · rotorvibe · pipeline-safety-toolkit · h2physics · hydrogen-station-sim · lh2dt_models · prism · prism-dynasense · psa-dyna · process-monitoring-toolkit · process-risk-consequence-toolkit · lh2-process-simulator · pha-core-public · piping-core · pressure-vessel-core |
+| Process simulation and risk integration | monitoring-diagnostics-toolkit · plantdesign-toolkit · rotorvibe · pipeline-safety-toolkit · h2physics · hydrogen-station-sim · lh2dt_models · prism · prism-dynasense · psa-dyna · process-monitoring-toolkit · process-risk-consequence-toolkit · lh2-process-simulator · pha-core-public · piping-core · piping-core-h2 · pressure-vessel-core |
 | Safety knowledge systems | saga-py · saga-sts |
 | Release sources and dispersion | plumeswift · slabx · slabx-lh2 · degadisx · degali · lh2poolx · DynamicLH2PoolX |
 | Fire and storage-tank analysis | pifira · lh2-psv-tno-risk · lpg-fire-simulator |
@@ -47,6 +47,12 @@ This profile covers **39 research/software projects**, grouped by purpose. Toget
 MIT-licensed Python library for 37 selected calculations and evidence checks tied to ASME BPVC Section VIII, Division 1 (2017). Material data, chart readings and test criteria are supplied by the caller.
 
 The v0.1.0 GitHub wheel passed seven synthetic tests and both README examples in the upstream release checks on Python 3.12 and 3.14. Direct comparisons with the 2017 external-pressure charts and specimen-level UG-84 reports remain outside that verification. [v0.1.0](https://github.com/lyullee/pressure-vessel-core/releases/tag/v0.1.0) Version 0.1.0 is also available on PyPI, with a versioned source archive on Zenodo. [PyPI 0.1.0](https://pypi.org/project/pressure-vessel-core/0.1.0/) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24891668)
+
+### [piping-core-h2](https://github.com/lyullee/piping-core-h2)
+
+MIT-licensed Python 3.12+ library for standalone hydrogen piping pressure, stress and thermal calculations. The optional extractor and catalog workflows for ASME B31.12-2014 require separately supplied authorized reference data.
+
+The Windows CPython 3.12 release record reports 10 standalone tests per installation path, 1,099 catalog links, 21 SQLite execution round trips and 136 regenerated outputs. These checks cover the software and reproduction workflow. Project engineering approval was outside scope. The rc3 candidate is available on GitHub and archived on Zenodo. [GitHub v0.1.0rc3](https://github.com/lyullee/piping-core-h2/releases/tag/v0.1.0rc3) · [VERIFICATION.json](https://github.com/lyullee/piping-core-h2/releases/download/v0.1.0rc3/VERIFICATION.json) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24912200)
 
 ### [piping-core](https://github.com/lyullee/piping-core)
 
@@ -430,4 +436,4 @@ For research collaboration, hydrogen-safety modelling or scientific-software dis
 
 Consult each repository's licence, citation metadata/DOI, data policy and validation record before reuse. The descriptions here preserve the repositories' stated research boundaries; they do not independently certify safety-related outputs.
 
-<sub>Public-repository review: 2026-12-07 · 39 research projects + profile and website repositories (41 public repositories).</sub>
+<sub>Public-repository review: 2026-12-07 · 40 research projects + profile and website repositories (42 public repositories).</sub>

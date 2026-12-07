@@ -22,13 +22,19 @@
 
 プロセス異常監視、人間信頼性、リスクベース検査、バイオメタンTEAと部分環境会計にも研究を拡張しています。
 
-> 英語版メインREADMEをもとにした各言語向けガイドです。39プロジェクトの目的・機能・根拠の範囲を要約しています。詳細は英語版と各リポジトリをご参照ください。確認日：2026-12-07。今回の更新では検証計算を独立に再実行していません。
+> 英語版メインREADMEをもとにした各言語向けガイドです。40プロジェクトの目的・機能・根拠の範囲を要約しています。詳細は英語版と各リポジトリをご参照ください。確認日：2026-12-07。今回の更新では検証計算を独立に再実行していません。
 
 ## 新しい公開アプリケーション
 
 ### [pressure-vessel-core](https://github.com/lyullee/pressure-vessel-core)
 
 ASME BPVC Section VIII, Division 1（2017 年版）の一部を対象に、37 種類の計算と根拠確認を提供する MIT ライセンスの Python ライブラリです。材料データ、線図の読取値、試験基準は利用者が入力します。GitHub の v0.1.0 wheel は上流の Python 3.12・3.14 で合成試験 7 件と README 例 2 件を通過しました。2017 年版の外圧線図と UG-84 の試験片別報告との直接比較は検証対象外です。 [v0.1.0](https://github.com/lyullee/pressure-vessel-core/releases/tag/v0.1.0) 0.1.0 は PyPI でも公開され、Zenodo にこのバージョンのソースが保存されています。 [PyPI 0.1.0](https://pypi.org/project/pressure-vessel-core/0.1.0/) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24891668)
+
+### [piping-core-h2](https://github.com/lyullee/piping-core-h2)
+
+水素配管の圧力・応力・熱計算を単独で実行できる MIT ライセンスの Python 3.12+ ライブラリです。ASME B31.12-2014 のカタログと任意の抽出ツールには、利用許諾を得た参照データを別途用意します。
+
+Windows CPython 3.12 の公開記録では、導入方式ごとの単独試験 10 件、カタログリンク 1,099 件、SQLite 実行記録の往復 21 件、出力 136 件の再生成を確認しています。検証範囲はソフトウェアと再現手順で、個別案件の設計承認は対象外です。rc3 候補版は GitHub と Zenodo で公開されています。 [GitHub v0.1.0rc3](https://github.com/lyullee/piping-core-h2/releases/tag/v0.1.0rc3) · [VERIFICATION.json](https://github.com/lyullee/piping-core-h2/releases/download/v0.1.0rc3/VERIFICATION.json) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24912200)
 
 ### [piping-core](https://github.com/lyullee/piping-core)
 
