@@ -34,7 +34,7 @@ MIT लाइसेंस वाली Python लाइब्रेरी ASME B
 
 MIT लाइसेंस वाली Python 3.12+ लाइब्रेरी हाइड्रोजन पाइपिंग के दबाव, प्रतिबल और ऊष्मीय गणना को स्वतंत्र रूप से चलाती है। ASME B31.12-2014 कैटलॉग और वैकल्पिक निष्कर्षण उपकरण के लिए अधिकृत संदर्भ डेटा अलग से देना होता है।
 
-Windows CPython 3.12 के रिलीज़ रिकॉर्ड में हर स्थापना विधि पर 10 स्वतंत्र परीक्षण, 1,099 कैटलॉग लिंक, SQLite में निष्पादन रिकॉर्ड लिखने और पढ़ने की 21 जाँचें तथा 136 आउटपुट का पुनर्निर्माण दर्ज है। जाँच का दायरा सॉफ़्टवेयर और पुनरुत्पादन है। परियोजना की इंजीनियरिंग मंज़ूरी इसमें शामिल नहीं थी। rc3 उम्मीदवार GitHub और Zenodo पर उपलब्ध है। [GitHub v0.1.0rc3](https://github.com/lyullee/piping-core-h2/releases/tag/v0.1.0rc3) · [VERIFICATION.json](https://github.com/lyullee/piping-core-h2/releases/download/v0.1.0rc3/VERIFICATION.json) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24912200)
+Windows CPython 3.12 के रिलीज़ रिकॉर्ड में हर स्थापना विधि पर 10 स्वतंत्र परीक्षण, 1,099 कैटलॉग लिंक, SQLite में निष्पादन रिकॉर्ड लिखने और पढ़ने की 21 जाँचें तथा 136 आउटपुट का पुनर्निर्माण दर्ज है। जाँच का दायरा सॉफ़्टवेयर और पुनरुत्पादन है। परियोजना की इंजीनियरिंग मंज़ूरी इसमें शामिल नहीं थी। rc3 उम्मीदवार GitHub और Zenodo पर उपलब्ध है। कोर और वैकल्पिक निष्कर्षण उपकरण के रिलीज़ उम्मीदवार PyPI पर भी उपलब्ध हैं। [piping-core-h2](https://pypi.org/project/piping-core-h2/0.1.0rc3/) · [piping-core-h2-extract](https://pypi.org/project/piping-core-h2-extract/0.1.0rc3/) · [GitHub v0.1.0rc3](https://github.com/lyullee/piping-core-h2/releases/tag/v0.1.0rc3) · [VERIFICATION.json](https://github.com/lyullee/piping-core-h2/releases/download/v0.1.0rc3/VERIFICATION.json) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24912200)
 
 ### [piping-core](https://github.com/lyullee/piping-core)
 

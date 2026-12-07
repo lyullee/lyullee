@@ -34,7 +34,7 @@
 
 采用 MIT 许可的 Python 3.12+ 库，支持独立计算氢气管道的压力、应力和热效应。ASME B31.12-2014 目录及可选提取器需要另行提供经授权的参考数据。
 
-发布记录显示，在 Windows CPython 3.12 上，每种安装方式进行了 10 项独立测试，并核查了 1,099 个目录链接、21 次 SQLite 执行记录往返及 136 个输出的再生成。这些检查涵盖软件与复现流程，项目工程审批不在范围内。rc3 候选版已在 GitHub 和 Zenodo 公开。 [GitHub v0.1.0rc3](https://github.com/lyullee/piping-core-h2/releases/tag/v0.1.0rc3) · [VERIFICATION.json](https://github.com/lyullee/piping-core-h2/releases/download/v0.1.0rc3/VERIFICATION.json) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24912200)
+发布记录显示，在 Windows CPython 3.12 上，每种安装方式进行了 10 项独立测试，并核查了 1,099 个目录链接、21 次 SQLite 执行记录往返及 136 个输出的再生成。这些检查涵盖软件与复现流程，项目工程审批不在范围内。rc3 候选版已在 GitHub 和 Zenodo 公开。 核心库和可选提取器的候选版本也已在 PyPI 发布。 [piping-core-h2](https://pypi.org/project/piping-core-h2/0.1.0rc3/) · [piping-core-h2-extract](https://pypi.org/project/piping-core-h2-extract/0.1.0rc3/) · [GitHub v0.1.0rc3](https://github.com/lyullee/piping-core-h2/releases/tag/v0.1.0rc3) · [VERIFICATION.json](https://github.com/lyullee/piping-core-h2/releases/download/v0.1.0rc3/VERIFICATION.json) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24912200)
 
 ### [piping-core](https://github.com/lyullee/piping-core)
 

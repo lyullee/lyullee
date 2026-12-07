@@ -34,7 +34,7 @@ ASME BPVC Section VIII, Division 1(2017)의 일부 계산과 근거 확인을 �
 
 수소 배관의 압력·응력·열 계산을 제공하는 MIT 라이선스 Python 3.12+ 라이브러리입니다. ASME B31.12-2014 카탈로그와 선택형 추출기를 사용하려면 이용 권한이 있는 참조 데이터를 별도로 준비해야 합니다.
 
-공개 기록에 따르면 Windows CPython 3.12에서 설치 방식별 독립 테스트 10개, 카탈로그 링크 1,099개, SQLite 실행 기록 왕복 21건과 산출물 136개 재생성을 확인했습니다. 검증 범위는 소프트웨어와 재현 절차이며, 프로젝트 설계 승인은 평가 범위 밖입니다. rc3 후보판은 GitHub와 Zenodo에 공개됐습니다. [GitHub v0.1.0rc3](https://github.com/lyullee/piping-core-h2/releases/tag/v0.1.0rc3) · [VERIFICATION.json](https://github.com/lyullee/piping-core-h2/releases/download/v0.1.0rc3/VERIFICATION.json) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24912200)
+공개 기록에 따르면 Windows CPython 3.12에서 설치 방식별 독립 테스트 10개, 카탈로그 링크 1,099개, SQLite 실행 기록 왕복 21건과 산출물 136개 재생성을 확인했습니다. 검증 범위는 소프트웨어와 재현 절차이며, 프로젝트 설계 승인은 평가 범위 밖입니다. rc3 후보판은 GitHub와 Zenodo에 공개됐습니다. 코어와 선택형 추출기의 릴리스 후보판도 PyPI에서 받을 수 있습니다. [piping-core-h2](https://pypi.org/project/piping-core-h2/0.1.0rc3/) · [piping-core-h2-extract](https://pypi.org/project/piping-core-h2-extract/0.1.0rc3/) · [GitHub v0.1.0rc3](https://github.com/lyullee/piping-core-h2/releases/tag/v0.1.0rc3) · [VERIFICATION.json](https://github.com/lyullee/piping-core-h2/releases/download/v0.1.0rc3/VERIFICATION.json) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24912200)
 
 ### [piping-core](https://github.com/lyullee/piping-core)
 

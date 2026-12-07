@@ -34,7 +34,7 @@ ASME BPVC Section VIII, Division 1（2017 年版）の一部を対象に、37 �
 
 水素配管の圧力・応力・熱計算を単独で実行できる MIT ライセンスの Python 3.12+ ライブラリです。ASME B31.12-2014 のカタログと任意の抽出ツールには、利用許諾を得た参照データを別途用意します。
 
-Windows CPython 3.12 の公開記録では、導入方式ごとの単独試験 10 件、カタログリンク 1,099 件、SQLite 実行記録の往復 21 件、出力 136 件の再生成を確認しています。検証範囲はソフトウェアと再現手順で、個別案件の設計承認は対象外です。rc3 候補版は GitHub と Zenodo で公開されています。 [GitHub v0.1.0rc3](https://github.com/lyullee/piping-core-h2/releases/tag/v0.1.0rc3) · [VERIFICATION.json](https://github.com/lyullee/piping-core-h2/releases/download/v0.1.0rc3/VERIFICATION.json) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24912200)
+Windows CPython 3.12 の公開記録では、導入方式ごとの単独試験 10 件、カタログリンク 1,099 件、SQLite 実行記録の往復 21 件、出力 136 件の再生成を確認しています。検証範囲はソフトウェアと再現手順で、個別案件の設計承認は対象外です。rc3 候補版は GitHub と Zenodo で公開されています。 コアと任意の抽出ツールのリリース候補版は PyPI でも入手できます。 [piping-core-h2](https://pypi.org/project/piping-core-h2/0.1.0rc3/) · [piping-core-h2-extract](https://pypi.org/project/piping-core-h2-extract/0.1.0rc3/) · [GitHub v0.1.0rc3](https://github.com/lyullee/piping-core-h2/releases/tag/v0.1.0rc3) · [VERIFICATION.json](https://github.com/lyullee/piping-core-h2/releases/download/v0.1.0rc3/VERIFICATION.json) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24912200)
 
 ### [piping-core](https://github.com/lyullee/piping-core)
 
