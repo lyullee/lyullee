@@ -182,7 +182,7 @@ API-RP-581リスクベース検査計算を独立作成した非公式Python実�
 
 障害物周辺の水素の時間変化を三次元でモデル化する MIT ライセンスの研究ソフトウェアです。診断風速場、有限体積輸送、選択式の極低温放出源モデルを組み合わせます。
 
-公開検証記録は FFI の液体水素試験 7 件と対応する 210 試料を比較しています。障害物のデモ 6 件は合成入力を使用します。現場とセンサーの性能には別途検証が必要です。v0.1.0a2 は Zenodo に登録されています。 [検証記録](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25074579)
+公開検証記録は FFI の液体水素試験 7 件と対応する 210 試料を比較しています。障害物のデモ 6 件は合成入力を使用します。現場とセンサーの性能には別途検証が必要です。v0.1.0a3 は Zenodo に登録されています。 [検証記録](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25074645) 公開 wheel 0.1.0a3 を使い、Windows x64 と Python 3.12 で合成障害物ケース 6 件すべてを再現したとプロジェクトは報告しています。 [PyPI 0.1.0a3](https://pypi.org/project/swiftflow-dispersion/0.1.0a3/)
 
 ### [plumeswift](https://github.com/lyullee/plumeswift)
 

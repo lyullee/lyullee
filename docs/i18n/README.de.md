@@ -182,7 +182,7 @@ Separat erhaltene ältere Java-21-/Spring-Boot-Ausgabe von SAGA. Tika, Lucene/No
 
 MIT-lizenzierte Forschungssoftware für die zeitaufgelöste 3D-Ausbreitung von Wasserstoff um Hindernisse. Sie verbindet diagnostische Windfelder, Finite-Volumen-Transport und optionale kryogene Quellmodelle.
 
-Der Bericht vergleicht sieben FFI-Flüssigwasserstoffversuche und 210 zugeordnete Stichproben. Die sechs Hindernisbeispiele verwenden synthetische Eingaben. Standort- und Sensorleistung erfordern eine eigene Validierung. Das Softwarearchiv v0.1.0a2 ist auf Zenodo registriert. [Validierungsbericht](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25074579)
+Der Bericht vergleicht sieben FFI-Flüssigwasserstoffversuche und 210 zugeordnete Stichproben. Die sechs Hindernisbeispiele verwenden synthetische Eingaben. Standort- und Sensorleistung erfordern eine eigene Validierung. Das Softwarearchiv v0.1.0a3 ist auf Zenodo registriert. [Validierungsbericht](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25074645) Das Projekt berichtet, alle sechs synthetischen Hindernisfälle mit dem öffentlichen Wheel 0.1.0a3 unter Windows x64 und Python 3.12 reproduziert zu haben. [PyPI 0.1.0a3](https://pypi.org/project/swiftflow-dispersion/0.1.0a3/)
 
 ### [plumeswift](https://github.com/lyullee/plumeswift)
 

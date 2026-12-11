@@ -182,7 +182,7 @@ Versión anterior de SAGA en Java 21/Spring Boot, conservada de forma independie
 
 Software de investigación con licencia MIT para estudiar la dispersión 3D de hidrógeno en el tiempo alrededor de obstáculos. Combina campos de viento diagnósticos, transporte por volúmenes finitos y un modelo opcional de fuente criogénica.
 
-El informe compara siete ensayos FFI con hidrógeno líquido y 210 muestras emparejadas. Las seis demostraciones usan entradas sintéticas. El rendimiento en campo y de los sensores requiere validación específica. El archivo v0.1.0a2 está registrado en Zenodo. [Informe de validación](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25074579)
+El informe compara siete ensayos FFI con hidrógeno líquido y 210 muestras emparejadas. Las seis demostraciones usan entradas sintéticas. El rendimiento en campo y de los sensores requiere validación específica. El archivo v0.1.0a3 está registrado en Zenodo. [Informe de validación](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25074645) El proyecto informa que reprodujo los seis casos sintéticos con obstáculos usando el wheel público 0.1.0a3 en Windows x64 con Python 3.12. [PyPI 0.1.0a3](https://pypi.org/project/swiftflow-dispersion/0.1.0a3/)
 
 ### [plumeswift](https://github.com/lyullee/plumeswift)
 

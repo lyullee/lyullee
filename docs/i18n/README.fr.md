@@ -182,7 +182,7 @@ Ancienne édition Java 21/Spring Boot de SAGA conservée séparément. Tika, Luc
 
 Logiciel de recherche sous licence MIT pour la dispersion 3D de l’hydrogène autour d’obstacles au cours du temps. Il combine des champs de vent diagnostiques, un transport par volumes finis et un modèle de source cryogénique facultatif.
 
-Le rapport compare sept essais FFI d’hydrogène liquide et 210 échantillons appariés. Les six démonstrations utilisent des entrées synthétiques. Les performances sur site et des capteurs nécessitent une validation distincte. L’archive v0.1.0a2 est enregistrée sur Zenodo. [Rapport de validation](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25074579)
+Le rapport compare sept essais FFI d’hydrogène liquide et 210 échantillons appariés. Les six démonstrations utilisent des entrées synthétiques. Les performances sur site et des capteurs nécessitent une validation distincte. L’archive v0.1.0a3 est enregistrée sur Zenodo. [Rapport de validation](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25074645) Le projet rapporte avoir reproduit les six cas synthétiques avec obstacles à partir du wheel public 0.1.0a3, sous Windows x64 et Python 3.12. [PyPI 0.1.0a3](https://pypi.org/project/swiftflow-dispersion/0.1.0a3/)
 
 ### [plumeswift](https://github.com/lyullee/plumeswift)
 

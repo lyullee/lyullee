@@ -221,7 +221,7 @@ The earlier Java/Spring Boot SAGA implementation, preserved as a separate source
 
 MIT-licensed research software for time-resolved 3D hydrogen dispersion around obstacles. It combines diagnostic wind fields with finite-volume transport and optional cryogenic source physics.
 
-The reported FFI comparison covers seven liquid-hydrogen trials and 210 matched samples. The six obstacle demonstrations use synthetic inputs. Site and sensor performance require separate validation. The v0.1.0a2 software archive is registered on Zenodo. [Validation record](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25074579)
+The reported FFI comparison covers seven liquid-hydrogen trials and 210 matched samples. The six obstacle demonstrations use synthetic inputs. Site and sensor performance require separate validation. The v0.1.0a3 software archive is registered on Zenodo. [Validation record](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25074645) The project reports reproducing all six synthetic obstacle cases from the public 0.1.0a3 wheel on Windows x64 with Python 3.12. [PyPI 0.1.0a3](https://pypi.org/project/swiftflow-dispersion/0.1.0a3/)
 
 ### [plumeswift](https://github.com/lyullee/plumeswift)
 

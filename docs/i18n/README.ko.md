@@ -182,7 +182,7 @@ Java 21/Spring Boot 기반 SAGA 초기 구현을 독립 보존합니다. Tika, L
 
 장애물 주변의 시간별 3차원 수소 확산을 모델링하는 MIT 라이선스 연구 소프트웨어입니다. 진단 바람장, 유한체적 수송, 선택형 극저온 방출원 모델을 결합합니다.
 
-공개 검증 기록은 FFI 액체수소 시험 7건과 대응 표본 210개를 비교합니다. 장애물 실증 예시 6개에는 합성 입력을 사용합니다. 현장 및 센서 성능에는 별도 검증이 필요합니다. v0.1.0a2 소프트웨어 보존본은 Zenodo에 등록됐습니다. [검증 기록](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25074579)
+공개 검증 기록은 FFI 액체수소 시험 7건과 대응 표본 210개를 비교합니다. 장애물 실증 예시 6개에는 합성 입력을 사용합니다. 현장 및 센서 성능에는 별도 검증이 필요합니다. v0.1.0a3 소프트웨어 보존본은 Zenodo에 등록됐습니다. [검증 기록](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25074645) 프로젝트는 Windows x64의 Python 3.12에서 공개 0.1.0a3 wheel로 합성 장애물 사례 6개를 모두 재현했다고 보고합니다. [PyPI 0.1.0a3](https://pypi.org/project/swiftflow-dispersion/0.1.0a3/)
 
 ### [plumeswift](https://github.com/lyullee/plumeswift)
 
