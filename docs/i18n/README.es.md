@@ -22,7 +22,7 @@ También trabajo en cribado de suministro de amoníaco, separación dinámica PS
 
 Mis herramientas incluyen también monitoreo de procesos, fiabilidad humana, inspección basada en riesgo y TEA/contabilidad ambiental parcial del biometano.
 
-> Guía localizada del README principal en inglés: objetivos, funciones y límites de la evidencia de los 40 proyectos. Los detalles técnicos están en la versión inglesa y en cada repositorio. Revisión: 2026-12-07; no se repitieron de forma independiente los cálculos de validación para esta actualización.
+> Guía localizada del README principal en inglés: objetivos, funciones y límites de la evidencia de los 41 proyectos. Los detalles técnicos están en la versión inglesa y en cada repositorio. Revisión: 2026-12-11; no se repitieron de forma independiente los cálculos de validación para esta actualización.
 
 ## Nuevas aplicaciones públicas
 
@@ -177,6 +177,12 @@ La versión 2.0.2 admite el análisis directo para el simulador 0.1.3 y distingu
 ### [saga-sts](https://github.com/lyullee/saga-sts)
 
 Versión anterior de SAGA en Java 21/Spring Boot, conservada de forma independiente. Tika, Lucene/Nori, pgvector, Spring AI y Ollama integran búsqueda, conversación y módulos HAZOP/LPG. Excluye documentos e índices privados; sus API y entorno no sustituyen directamente a SAGA-PY.
+
+### [SwiftFlowDispersion](https://github.com/lyullee/SwiftFlowDispersion)
+
+Software de investigación con licencia MIT para estudiar la dispersión 3D de hidrógeno en el tiempo alrededor de obstáculos. Combina campos de viento diagnósticos, transporte por volúmenes finitos y un modelo opcional de fuente criogénica.
+
+El informe compara siete ensayos FFI con hidrógeno líquido y 210 muestras emparejadas. Las seis demostraciones usan entradas sintéticas. El rendimiento en campo y de los sensores requiere validación específica. El archivo v0.1.0a2 está registrado en Zenodo. [Informe de validación](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25074579)
 
 ### [plumeswift](https://github.com/lyullee/plumeswift)
 

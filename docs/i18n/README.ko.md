@@ -22,7 +22,7 @@
 
 최근에는 공정 이상 탐지, 인적 신뢰도, 위험기반검사와 바이오메탄 TEA·부분 환경 회계까지 연구 도구를 확장하고 있습니다.
 
-> 이 페이지는 영어 메인 README의 현지화된 프로젝트 안내입니다. 40개 프로젝트의 목적·기능·근거 범위를 요약하며 상세 기술 설명은 영어 메인과 각 저장소에서 확인할 수 있습니다. 검토일: 2026-12-07. 이번 프로필 수정에서 검증 계산을 독립적으로 재실행하지 않았습니다.
+> 이 페이지는 영어 메인 README의 현지화된 프로젝트 안내입니다. 41개 프로젝트의 목적·기능·근거 범위를 요약하며 상세 기술 설명은 영어 메인과 각 저장소에서 확인할 수 있습니다. 검토일: 2026-12-11. 이번 프로필 수정에서 검증 계산을 독립적으로 재실행하지 않았습니다.
 
 ## 새 공개 응용 프로그램
 
@@ -177,6 +177,12 @@ API-RP-581 기반 위험기반검사 계산과 워크플로를 독립 작성한 
 ### [saga-sts](https://github.com/lyullee/saga-sts)
 
 Java 21/Spring Boot 기반 SAGA 초기 구현을 독립 보존합니다. Tika, Lucene/Nori, pgvector, Spring AI와 Ollama로 문서 검색·대화 및 HAZOP/LPG 기능을 구성합니다. 비공개 문서·인덱스는 제외하며 SAGA-PY와 API·런타임이 달라 바로 대체할 수 없습니다.
+
+### [SwiftFlowDispersion](https://github.com/lyullee/SwiftFlowDispersion)
+
+장애물 주변의 시간별 3차원 수소 확산을 모델링하는 MIT 라이선스 연구 소프트웨어입니다. 진단 바람장, 유한체적 수송, 선택형 극저온 방출원 모델을 결합합니다.
+
+공개 검증 기록은 FFI 액체수소 시험 7건과 대응 표본 210개를 비교합니다. 장애물 실증 예시 6개에는 합성 입력을 사용합니다. 현장 및 센서 성능에는 별도 검증이 필요합니다. v0.1.0a2 소프트웨어 보존본은 Zenodo에 등록됐습니다. [검증 기록](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25074579)
 
 ### [plumeswift](https://github.com/lyullee/plumeswift)
 

@@ -22,7 +22,7 @@ Weitere Themen sind Ammoniakversorgung, dynamische PSA/VPSA-Trennung sowie zeita
 
 Hinzugekommen sind Prozessüberwachung, menschliche Zuverlässigkeit, risikobasierte Inspektion sowie Biomethan-TEA und partielle Umweltbilanzierung.
 
-> Lokalisierter Leitfaden zum englischen Haupt-README mit Zielen, Funktionen und Evidenzgrenzen aller 40 Projekte. Technische Einzelheiten stehen im englischen Text und in den Repositories. Prüfdatum: 2026-12-07; Validierungsrechnungen wurden für diese Profiländerung nicht unabhängig wiederholt.
+> Lokalisierter Leitfaden zum englischen Haupt-README mit Zielen, Funktionen und Evidenzgrenzen aller 41 Projekte. Technische Einzelheiten stehen im englischen Text und in den Repositories. Prüfdatum: 2026-12-11; Validierungsrechnungen wurden für diese Profiländerung nicht unabhängig wiederholt.
 
 ## Neue öffentliche Anwendungen
 
@@ -177,6 +177,12 @@ Version 2.0.2 unterstützt die direkte Analyse für Simulator 0.1.3 und untersch
 ### [saga-sts](https://github.com/lyullee/saga-sts)
 
 Separat erhaltene ältere Java-21-/Spring-Boot-Ausgabe von SAGA. Tika, Lucene/Nori, pgvector, Spring AI und Ollama unterstützen Suche, Dialog und HAZOP/LPG-Module. Private Dokumente und Indizes fehlen bewusst; Laufzeit und APIs sind kein direkter Ersatz für SAGA-PY.
+
+### [SwiftFlowDispersion](https://github.com/lyullee/SwiftFlowDispersion)
+
+MIT-lizenzierte Forschungssoftware für die zeitaufgelöste 3D-Ausbreitung von Wasserstoff um Hindernisse. Sie verbindet diagnostische Windfelder, Finite-Volumen-Transport und optionale kryogene Quellmodelle.
+
+Der Bericht vergleicht sieben FFI-Flüssigwasserstoffversuche und 210 zugeordnete Stichproben. Die sechs Hindernisbeispiele verwenden synthetische Eingaben. Standort- und Sensorleistung erfordern eine eigene Validierung. Das Softwarearchiv v0.1.0a2 ist auf Zenodo registriert. [Validierungsbericht](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25074579)
 
 ### [plumeswift](https://github.com/lyullee/plumeswift)
 

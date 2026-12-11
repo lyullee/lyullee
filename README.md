@@ -27,13 +27,13 @@ I focus on **traceable scientific computing**: mass and energy accounting, numer
 
 ## Project guide
 
-This profile covers **40 research/software projects**, grouped by purpose. Together with the profile and website repositories, the account has 42 public repositories at the review date. Project descriptions follow their public documentation; their validation results have not been independently rerun for this profile update.
+This profile covers **41 research/software projects**, grouped by purpose. Together with the profile and website repositories, the account has 43 public repositories at the review date. Project descriptions follow their public documentation; their validation results have not been independently rerun for this profile update.
 
 | Area | Projects |
 | --- | --- |
 | Process simulation and risk integration | monitoring-diagnostics-toolkit · plantdesign-toolkit · rotorvibe · pipeline-safety-toolkit · h2physics · hydrogen-station-sim · lh2dt_models · prism · prism-dynasense · psa-dyna · process-monitoring-toolkit · process-risk-consequence-toolkit · lh2-process-simulator · pha-core-public · piping-core · piping-core-h2 · pressure-vessel-core |
 | Safety knowledge systems | saga-py · saga-sts |
-| Release sources and dispersion | plumeswift · slabx · slabx-lh2 · degadisx · degali · lh2poolx · DynamicLH2PoolX |
+| Release sources and dispersion | SwiftFlowDispersion · plumeswift · slabx · slabx-lh2 · degadisx · degali · lh2poolx · DynamicLH2PoolX |
 | Fire and storage-tank analysis | pifira · lh2-psv-tno-risk · lpg-fire-simulator |
 | Ammonia supply-system screening | ammonia-supply-risk · ress-ammonia-safety-portfolios |
 | Human reliability and risk-based inspection | human-reliability-toolkit · api581-risk-analysis |
@@ -216,6 +216,12 @@ The earlier Java/Spring Boot SAGA implementation, preserved as a separate source
 - **Relationship:** its runtime and APIs differ from SAGA-PY; it is not a drop-in replacement or a validated live-station safety controller.
 
 ## Release sources and atmospheric dispersion
+
+### [SwiftFlowDispersion](https://github.com/lyullee/SwiftFlowDispersion)
+
+MIT-licensed research software for time-resolved 3D hydrogen dispersion around obstacles. It combines diagnostic wind fields with finite-volume transport and optional cryogenic source physics.
+
+The reported FFI comparison covers seven liquid-hydrogen trials and 210 matched samples. The six obstacle demonstrations use synthetic inputs. Site and sensor performance require separate validation. The v0.1.0a2 software archive is registered on Zenodo. [Validation record](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25074579)
 
 ### [plumeswift](https://github.com/lyullee/plumeswift)
 
@@ -436,4 +442,4 @@ For research collaboration, hydrogen-safety modelling or scientific-software dis
 
 Consult each repository's licence, citation metadata/DOI, data policy and validation record before reuse. The descriptions here preserve the repositories' stated research boundaries; they do not independently certify safety-related outputs.
 
-<sub>Public-repository review: 2026-12-07 · 40 research projects + profile and website repositories (42 public repositories).</sub>
+<sub>Public-repository review: 2026-12-11 · 41 research projects + profile and website repositories (43 public repositories).</sub>

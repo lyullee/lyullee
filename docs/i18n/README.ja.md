@@ -22,7 +22,7 @@
 
 プロセス異常監視、人間信頼性、リスクベース検査、バイオメタンTEAと部分環境会計にも研究を拡張しています。
 
-> 英語版メインREADMEをもとにした各言語向けガイドです。40プロジェクトの目的・機能・根拠の範囲を要約しています。詳細は英語版と各リポジトリをご参照ください。確認日：2026-12-07。今回の更新では検証計算を独立に再実行していません。
+> 英語版メインREADMEをもとにした各言語向けガイドです。41プロジェクトの目的・機能・根拠の範囲を要約しています。詳細は英語版と各リポジトリをご参照ください。確認日：2026-12-11。今回の更新では検証計算を独立に再実行していません。
 
 ## 新しい公開アプリケーション
 
@@ -177,6 +177,12 @@ API-RP-581リスクベース検査計算を独立作成した非公式Python実�
 ### [saga-sts](https://github.com/lyullee/saga-sts)
 
 初期のJava 21/Spring Boot版SAGAを独立保存しています。Tika、Lucene/Nori、pgvector、Spring AI、Ollamaで検索・会話とHAZOP/LPG機能を構成します。非公開文書・索引は含まず、APIと実行環境が異なるためSAGA-PYを直接置換できません。
+
+### [SwiftFlowDispersion](https://github.com/lyullee/SwiftFlowDispersion)
+
+障害物周辺の水素の時間変化を三次元でモデル化する MIT ライセンスの研究ソフトウェアです。診断風速場、有限体積輸送、選択式の極低温放出源モデルを組み合わせます。
+
+公開検証記録は FFI の液体水素試験 7 件と対応する 210 試料を比較しています。障害物のデモ 6 件は合成入力を使用します。現場とセンサーの性能には別途検証が必要です。v0.1.0a2 は Zenodo に登録されています。 [検証記録](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25074579)
 
 ### [plumeswift](https://github.com/lyullee/plumeswift)
 
