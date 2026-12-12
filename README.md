@@ -304,9 +304,9 @@ A research record and lightweight post-processing package linking LH₂ tank sel
 
 ### [ress-ammonia-safety-portfolios](https://github.com/lyullee/ress-ammonia-safety-portfolios)
 
-CC BY 4.0 archive of three aggregate tables and five figures from a modeled ammonia supply safety study. It compares risk-target coverage and modeled 20-year costs for different portfolio sizes under the study assumptions.
+CC BY 4.0 archive from a modeling study of ammonia supply safety. Version 1.1.0 adds the supplementary methods PDF, selected aggregate results and figures. The study compares risk-target coverage and modeled costs across portfolios under its stated assumptions.
 
-All eight outputs match the published checksums. The archive provides results for inspection; reproducing the model requires inputs and code that are outside this release. [v1.0.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.0.0)
+All 74 files listed in the v1.1.0 release ZIP match its checksum manifest. The public files support checking reported tables and figures. A full model rerun requires inputs and code outside the public archive. The earlier v1.0.0 archive contains aggregate results in KRW. [v1.1.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.1.0) · [Zenodo](https://doi.org/10.5281/zenodo.25114459) · [v1.0.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.0.0)
 
 ### [ammonia-supply-risk](https://github.com/lyullee/ammonia-supply-risk)
 
@@ -442,4 +442,4 @@ For research collaboration, hydrogen-safety modelling or scientific-software dis
 
 Consult each repository's licence, citation metadata/DOI, data policy and validation record before reuse. The descriptions here preserve the repositories' stated research boundaries; they do not independently certify safety-related outputs.
 
-<sub>Public-repository review: 2026-12-11 · 41 research projects + profile and website repositories (43 public repositories).</sub>
+<sub>Public-repository review: 2026-12-12 · 41 research projects + profile and website repositories (43 public repositories).</sub>

@@ -22,7 +22,7 @@ Weitere Themen sind Ammoniakversorgung, dynamische PSA/VPSA-Trennung sowie zeita
 
 Hinzugekommen sind Prozessüberwachung, menschliche Zuverlässigkeit, risikobasierte Inspektion sowie Biomethan-TEA und partielle Umweltbilanzierung.
 
-> Lokalisierter Leitfaden zum englischen Haupt-README mit Zielen, Funktionen und Evidenzgrenzen aller 41 Projekte. Technische Einzelheiten stehen im englischen Text und in den Repositories. Prüfdatum: 2026-12-11; Validierungsrechnungen wurden für diese Profiländerung nicht unabhängig wiederholt.
+> Lokalisierter Leitfaden zum englischen Haupt-README mit Zielen, Funktionen und Evidenzgrenzen aller 41 Projekte. Technische Einzelheiten stehen im englischen Text und in den Repositories. Prüfdatum: 2026-12-12; Validierungsrechnungen wurden für diese Profiländerung nicht unabhängig wiederholt.
 
 ## Neue öffentliche Anwendungen
 
@@ -136,7 +136,7 @@ PRISM-DynaSense berechnet lokal Druckwasserstofffreisetzung, verzögerte Zündun
 
 ### [ress-ammonia-safety-portfolios](https://github.com/lyullee/ress-ammonia-safety-portfolios)
 
-Archiv unter CC BY 4.0 mit drei aggregierten Tabellen und fünf Abbildungen einer Sicherheitsstudie zur Ammoniakversorgung. Es vergleicht die Abdeckung des Risikoziels und modellierte 20-Jahres-Kosten für unterschiedlich große Portfolios unter den Studienannahmen. Alle acht Prüfsummen stimmen überein. Eingabedaten und Code für einen erneuten Modelllauf sind von dieser Veröffentlichung ausgenommen. [v1.0.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.0.0)
+CC-BY-4.0-Archiv einer Modellstudie zur Sicherheit der Ammoniakversorgung. Version 1.1.0 enthält ein PDF mit ergänzenden Methoden, ausgewählte aggregierte Ergebnisse und Abbildungen. Die Studie vergleicht unter ihren Annahmen die Abdeckung des Risikoziels und die modellierten Kosten verschiedener Portfolios. Die Prüfsummen aller 74 im ZIP aufgeführten Dateien stimmen mit der Prüfsummenliste überein. Die öffentlichen Dateien erlauben den Abgleich der veröffentlichten Tabellen und Abbildungen. Ein vollständiger Modelllauf erfordert Eingaben und Code außerhalb des öffentlichen Archivs. Version 1.0.0 enthält aggregierte Ergebnisse in südkoreanischen Won. [v1.1.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.1.0) · [Zenodo](https://doi.org/10.5281/zenodo.25114459) · [v1.0.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.0.0)
 
 ### [ammonia-supply-risk](https://github.com/lyullee/ammonia-supply-risk)
 

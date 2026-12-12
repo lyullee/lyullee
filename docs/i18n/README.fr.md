@@ -22,7 +22,7 @@ Mes travaux couvrent aussi la présélection des systèmes d’ammoniac, la sép
 
 Mes outils couvrent désormais aussi la surveillance des procédés, la fiabilité humaine, l’inspection fondée sur le risque et la TEA/comptabilité environnementale partielle du biométhane.
 
-> Guide localisé du README principal en anglais : objectifs, fonctions et limites des preuves pour 41 projets. Les détails techniques figurent dans la version anglaise et les dépôts. Revue : 2026-12-11 ; les calculs de validation n’ont pas été réexécutés indépendamment pour cette mise à jour.
+> Guide localisé du README principal en anglais : objectifs, fonctions et limites des preuves pour 41 projets. Les détails techniques figurent dans la version anglaise et les dépôts. Revue : 2026-12-12 ; les calculs de validation n’ont pas été réexécutés indépendamment pour cette mise à jour.
 
 ## Nouvelles applications publiques
 
@@ -136,7 +136,7 @@ PRISM-DynaSense calcule localement un rejet d’hydrogène pressurisé, l’allu
 
 ### [ress-ammonia-safety-portfolios](https://github.com/lyullee/ress-ammonia-safety-portfolios)
 
-Archive CC BY 4.0 de trois tableaux agrégés et cinq figures issus d’une étude de sécurité de l’approvisionnement en ammoniac. Elle compare la couverture de l’objectif de risque et les coûts modélisés sur 20 ans selon la taille des portefeuilles et les hypothèses de l’étude. Les huit sommes de contrôle concordent. Les entrées et le code nécessaires pour relancer le modèle sont hors du périmètre publié. [v1.0.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.0.0)
+Archive sous licence CC BY 4.0 d’une étude de modélisation sur la sécurité de l’approvisionnement en ammoniac. La version 1.1.0 fournit un PDF sur les méthodes complémentaires, une sélection de résultats agrégés et des figures. L’étude compare la couverture de l’objectif de risque et les coûts modélisés selon les portefeuilles, sous ses hypothèses. Les 74 fichiers répertoriés dans le ZIP de la version correspondent aux sommes de contrôle publiées. Les fichiers publics permettent de contrôler les tableaux et figures présentés. Une réexécution complète du modèle requiert des données d’entrée et du code hors de l’archive publique. La version 1.0.0 fournit les résultats agrégés en wons sud-coréens. [v1.1.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.1.0) · [Zenodo](https://doi.org/10.5281/zenodo.25114459) · [v1.0.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.0.0)
 
 ### [ammonia-supply-risk](https://github.com/lyullee/ammonia-supply-risk)
 

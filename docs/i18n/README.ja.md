@@ -22,7 +22,7 @@
 
 プロセス異常監視、人間信頼性、リスクベース検査、バイオメタンTEAと部分環境会計にも研究を拡張しています。
 
-> 英語版メインREADMEをもとにした各言語向けガイドです。41プロジェクトの目的・機能・根拠の範囲を要約しています。詳細は英語版と各リポジトリをご参照ください。確認日：2026-12-11。今回の更新では検証計算を独立に再実行していません。
+> 英語版メインREADMEをもとにした各言語向けガイドです。41プロジェクトの目的・機能・根拠の範囲を要約しています。詳細は英語版と各リポジトリをご参照ください。確認日：2026-12-12。今回の更新では検証計算を独立に再実行していません。
 
 ## 新しい公開アプリケーション
 
@@ -136,7 +136,7 @@ PRISM-DynaSenseは加圧水素放出、遅延着火、上流隔離、下流残�
 
 ### [ress-ammonia-safety-portfolios](https://github.com/lyullee/ress-ammonia-safety-portfolios)
 
-アンモニア供給の安全性を扱うモデル研究の集計表 3 点と図 5 点を収録した CC BY 4.0 のアーカイブです。研究の仮定に基づき、対策の組合せ規模別にリスク目標の達成範囲とモデル上の 20 年費用を比較します。8 点のチェックサムは公開値と一致しました。モデルの再実行に必要な入力とコードは公開範囲外です。 [v1.0.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.0.0)
+アンモニア供給の安全性を扱うモデル研究の CC BY 4.0 アーカイブです。v1.1.0 では補足手法の PDF、集計結果の抜粋、図を公開しています。研究の仮定のもとで、対策の組合せごとにリスク目標の達成範囲とモデル上の費用を比較します。 リリース ZIP の一覧にある 74 ファイルすべてでチェックサムが一致しました。公開資料で報告された表と図を照合できます。モデル全体の再実行には公開範囲外の入力とコードが必要です。旧版 v1.0.0 には韓国ウォン建ての集計結果が含まれます。 [v1.1.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.1.0) · [Zenodo](https://doi.org/10.5281/zenodo.25114459) · [v1.0.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.0.0)
 
 ### [ammonia-supply-risk](https://github.com/lyullee/ammonia-supply-risk)
 

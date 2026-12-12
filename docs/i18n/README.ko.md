@@ -22,7 +22,7 @@
 
 최근에는 공정 이상 탐지, 인적 신뢰도, 위험기반검사와 바이오메탄 TEA·부분 환경 회계까지 연구 도구를 확장하고 있습니다.
 
-> 이 페이지는 영어 메인 README의 현지화된 프로젝트 안내입니다. 41개 프로젝트의 목적·기능·근거 범위를 요약하며 상세 기술 설명은 영어 메인과 각 저장소에서 확인할 수 있습니다. 검토일: 2026-12-11. 이번 프로필 수정에서 검증 계산을 독립적으로 재실행하지 않았습니다.
+> 이 페이지는 영어 메인 README의 현지화된 프로젝트 안내입니다. 41개 프로젝트의 목적·기능·근거 범위를 요약하며 상세 기술 설명은 영어 메인과 각 저장소에서 확인할 수 있습니다. 검토일: 2026-12-12. 이번 프로필 수정에서 검증 계산을 독립적으로 재실행하지 않았습니다.
 
 ## 새 공개 응용 프로그램
 
@@ -136,7 +136,7 @@ PRISM-DynaSense는 가압 수소 방출→지연 점화→상류 격리→하류
 
 ### [ress-ammonia-safety-portfolios](https://github.com/lyullee/ress-ammonia-safety-portfolios)
 
-암모니아 공급 안전 연구의 집계표 3개와 그림 5개를 제공하는 CC BY 4.0 아카이브입니다. 연구 가정 아래 포트폴리오 규모별 위험 목표 충족 범위와 모형의 20년 비용을 비교합니다. 결과물 8개의 체크섬이 공개 명세와 일치했습니다. 모형을 재실행하는 데 필요한 입력과 코드는 이 공개본 범위 밖입니다. [v1.0.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.0.0)
+암모니아 공급 안전 모형 연구의 CC BY 4.0 아카이브입니다. v1.1.0은 보충 방법론 PDF, 선별된 집계 결과와 그림을 제공합니다. 연구 가정에 따라 포트폴리오별 위험 목표 충족 범위와 모형 비용을 비교합니다. 릴리스 ZIP 명세의 74개 파일이 모두 체크섬과 일치했습니다. 공개 자료로 보고된 표와 그림을 대조할 수 있습니다. 모형 전체를 재실행하려면 공개 범위 밖의 입력과 코드가 필요합니다. 기존 v1.0.0은 원화 기준 집계 결과를 제공합니다. [v1.1.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.1.0) · [Zenodo](https://doi.org/10.5281/zenodo.25114459) · [v1.0.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.0.0)
 
 ### [ammonia-supply-risk](https://github.com/lyullee/ammonia-supply-risk)
 
