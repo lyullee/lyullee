@@ -22,7 +22,7 @@
 
 최근에는 공정 이상 탐지, 인적 신뢰도, 위험기반검사와 바이오메탄 TEA·부분 환경 회계까지 연구 도구를 확장하고 있습니다.
 
-> 이 페이지는 영어 메인 README의 현지화된 프로젝트 안내입니다. 41개 프로젝트의 목적·기능·근거 범위를 요약하며 상세 기술 설명은 영어 메인과 각 저장소에서 확인할 수 있습니다. 검토일: 2026-12-12. 이번 프로필 수정에서 검증 계산을 독립적으로 재실행하지 않았습니다.
+> 이 페이지는 영어 메인 README의 현지화된 프로젝트 안내입니다. 41개 프로젝트의 목적·기능·근거 범위를 요약하며 상세 기술 설명은 영어 메인과 각 저장소에서 확인할 수 있습니다. 검토일: 2026-12-18. 이번 프로필 수정에서 검증 계산을 독립적으로 재실행하지 않았습니다.
 
 ## 새 공개 응용 프로그램
 
@@ -182,7 +182,7 @@ Java 21/Spring Boot 기반 SAGA 초기 구현을 독립 보존합니다. Tika, L
 
 장애물 주변의 시간별 3차원 수소 확산을 모델링하는 MIT 라이선스 연구 소프트웨어입니다. 진단 바람장, 유한체적 수송, 선택형 극저온 방출원 모델을 결합합니다.
 
-공개 검증 기록은 FFI 액체수소 시험 7건과 대응 표본 210개를 비교합니다. 장애물 실증 예시 6개에는 합성 입력을 사용합니다. 현장 및 센서 성능에는 별도 검증이 필요합니다. v0.1.0a3 소프트웨어 보존본은 Zenodo에 등록됐습니다. [검증 기록](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25074645) 프로젝트는 Windows x64의 Python 3.12에서 공개 0.1.0a3 wheel로 합성 장애물 사례 6개를 모두 재현했다고 보고합니다. [PyPI 0.1.0a3](https://pypi.org/project/swiftflow-dispersion/0.1.0a3/)
+공개 검증 기록은 FFI 액체수소 시험 7건과 대응 표본 210개를 비교합니다. 장애물 실증 예시 6개에는 합성 입력을 사용합니다. 현장 및 센서 성능에는 별도 검증이 필요합니다. v0.1.0a3 소프트웨어 보존본은 Zenodo에 등록됐습니다. [검증 기록](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25074645) 프로젝트는 Windows x64의 Python 3.12에서 공개 0.1.0a3 wheel로 합성 장애물 사례 6개를 모두 재현했다고 보고합니다. [PyPI 0.1.0a3](https://pypi.org/project/swiftflow-dispersion/0.1.0a3/) GitHub 연구용 프리릴리스 v0.1.0a4는 BAM의 단순화된 2동 배치에서 저온 증기 선별 모의 96건과 OpenFOAM 기반 참조 모델을 이용한 등온 비교 24건을 공개합니다. 프로젝트는 회귀 시험 207건 통과를 보고합니다. 결합 극저온 CFD와 현장 경보 성능은 비교 범위 밖입니다. [v0.1.0a4](https://github.com/lyullee/SwiftFlowDispersion/releases/tag/v0.1.0a4) · [BAM](https://github.com/lyullee/SwiftFlowDispersion/tree/v0.1.0a4/research/bam-screening)
 
 ### [plumeswift](https://github.com/lyullee/plumeswift)
 

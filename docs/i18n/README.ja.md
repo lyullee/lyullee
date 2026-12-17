@@ -22,7 +22,7 @@
 
 プロセス異常監視、人間信頼性、リスクベース検査、バイオメタンTEAと部分環境会計にも研究を拡張しています。
 
-> 英語版メインREADMEをもとにした各言語向けガイドです。41プロジェクトの目的・機能・根拠の範囲を要約しています。詳細は英語版と各リポジトリをご参照ください。確認日：2026-12-12。今回の更新では検証計算を独立に再実行していません。
+> 英語版メインREADMEをもとにした各言語向けガイドです。41プロジェクトの目的・機能・根拠の範囲を要約しています。詳細は英語版と各リポジトリをご参照ください。確認日：2026-12-18。今回の更新では検証計算を独立に再実行していません。
 
 ## 新しい公開アプリケーション
 
@@ -182,7 +182,7 @@ API-RP-581リスクベース検査計算を独立作成した非公式Python実�
 
 障害物周辺の水素の時間変化を三次元でモデル化する MIT ライセンスの研究ソフトウェアです。診断風速場、有限体積輸送、選択式の極低温放出源モデルを組み合わせます。
 
-公開検証記録は FFI の液体水素試験 7 件と対応する 210 試料を比較しています。障害物のデモ 6 件は合成入力を使用します。現場とセンサーの性能には別途検証が必要です。v0.1.0a3 は Zenodo に登録されています。 [検証記録](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25074645) 公開 wheel 0.1.0a3 を使い、Windows x64 と Python 3.12 で合成障害物ケース 6 件すべてを再現したとプロジェクトは報告しています。 [PyPI 0.1.0a3](https://pypi.org/project/swiftflow-dispersion/0.1.0a3/)
+公開検証記録は FFI の液体水素試験 7 件と対応する 210 試料を比較しています。障害物のデモ 6 件は合成入力を使用します。現場とセンサーの性能には別途検証が必要です。v0.1.0a3 は Zenodo に登録されています。 [検証記録](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25074645) 公開 wheel 0.1.0a3 を使い、Windows x64 と Python 3.12 で合成障害物ケース 6 件すべてを再現したとプロジェクトは報告しています。 [PyPI 0.1.0a3](https://pypi.org/project/swiftflow-dispersion/0.1.0a3/) GitHub の研究用プレリリース v0.1.0a4 は、BAM の簡略化した建物2棟の配置を用いた低温蒸気のスクリーニング計算96件と、OpenFOAM ベースの参照モデルとの等温比較24件を公開しています。プロジェクトは回帰テスト207件の合格を報告しています。連成極低温 CFD と現場の警報性能は比較範囲外です。 [v0.1.0a4](https://github.com/lyullee/SwiftFlowDispersion/releases/tag/v0.1.0a4) · [BAM](https://github.com/lyullee/SwiftFlowDispersion/tree/v0.1.0a4/research/bam-screening)
 
 ### [plumeswift](https://github.com/lyullee/plumeswift)
 

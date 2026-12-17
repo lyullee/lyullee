@@ -22,7 +22,7 @@ Mes travaux couvrent aussi la présélection des systèmes d’ammoniac, la sép
 
 Mes outils couvrent désormais aussi la surveillance des procédés, la fiabilité humaine, l’inspection fondée sur le risque et la TEA/comptabilité environnementale partielle du biométhane.
 
-> Guide localisé du README principal en anglais : objectifs, fonctions et limites des preuves pour 41 projets. Les détails techniques figurent dans la version anglaise et les dépôts. Revue : 2026-12-12 ; les calculs de validation n’ont pas été réexécutés indépendamment pour cette mise à jour.
+> Guide localisé du README principal en anglais : objectifs, fonctions et limites des preuves pour 41 projets. Les détails techniques figurent dans la version anglaise et les dépôts. Revue : 2026-12-18 ; les calculs de validation n’ont pas été réexécutés indépendamment pour cette mise à jour.
 
 ## Nouvelles applications publiques
 
@@ -182,7 +182,7 @@ Ancienne édition Java 21/Spring Boot de SAGA conservée séparément. Tika, Luc
 
 Logiciel de recherche sous licence MIT pour la dispersion 3D de l’hydrogène autour d’obstacles au cours du temps. Il combine des champs de vent diagnostiques, un transport par volumes finis et un modèle de source cryogénique facultatif.
 
-Le rapport compare sept essais FFI d’hydrogène liquide et 210 échantillons appariés. Les six démonstrations utilisent des entrées synthétiques. Les performances sur site et des capteurs nécessitent une validation distincte. L’archive v0.1.0a3 est enregistrée sur Zenodo. [Rapport de validation](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25074645) Le projet rapporte avoir reproduit les six cas synthétiques avec obstacles à partir du wheel public 0.1.0a3, sous Windows x64 et Python 3.12. [PyPI 0.1.0a3](https://pypi.org/project/swiftflow-dispersion/0.1.0a3/)
+Le rapport compare sept essais FFI d’hydrogène liquide et 210 échantillons appariés. Les six démonstrations utilisent des entrées synthétiques. Les performances sur site et des capteurs nécessitent une validation distincte. L’archive v0.1.0a3 est enregistrée sur Zenodo. [Rapport de validation](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25074645) Le projet rapporte avoir reproduit les six cas synthétiques avec obstacles à partir du wheel public 0.1.0a3, sous Windows x64 et Python 3.12. [PyPI 0.1.0a3](https://pypi.org/project/swiftflow-dispersion/0.1.0a3/) La préversion de recherche v0.1.0a4 sur GitHub documente 96 simulations de présélection de vapeur froide et 24 comparaisons isothermes avec une référence basée sur OpenFOAM, sur une implantation BAM simplifiée à deux bâtiments. Le projet rapporte 207 tests de régression réussis. La CFD cryogénique couplée et les performances des alarmes sur site restent hors du périmètre de la comparaison. [v0.1.0a4](https://github.com/lyullee/SwiftFlowDispersion/releases/tag/v0.1.0a4) · [BAM](https://github.com/lyullee/SwiftFlowDispersion/tree/v0.1.0a4/research/bam-screening)
 
 ### [plumeswift](https://github.com/lyullee/plumeswift)
 

@@ -22,7 +22,7 @@
 
 近期工具还扩展到过程异常监测、人因可靠性、风险检验及生物甲烷TEA与部分环境核算。
 
-> 本页是英文主 README 的本地化项目指南，概述41个项目的目标、功能和证据边界。详细技术信息请参阅英文主页和各项目仓库。审查日期：2026-12-12；此次简介更新未独立重新运行验证计算。
+> 本页是英文主 README 的本地化项目指南，概述41个项目的目标、功能和证据边界。详细技术信息请参阅英文主页和各项目仓库。审查日期：2026-12-18；此次简介更新未独立重新运行验证计算。
 
 ## 新增公开应用
 
@@ -182,7 +182,7 @@ PSA-Dyna是一维非等温多组分PSA/VPSA动态模型，包含有限体积床�
 
 采用 MIT 许可的研究软件，模拟障碍物周围随时间变化的三维氢气扩散。它结合诊断风场、有限体积输运及可选的低温源模型。
 
-公开验证记录比较了七次 FFI 液氢试验及 210 个匹配样本。六个障碍物演示使用合成输入。现场与传感器性能须另行验证。v0.1.0a3 软件存档已在 Zenodo 注册。 [验证记录](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25074645) 项目报告称，使用公开的 0.1.0a3 wheel，在 Windows x64 与 Python 3.12 环境中复现了全部六个合成障碍物案例。 [PyPI 0.1.0a3](https://pypi.org/project/swiftflow-dispersion/0.1.0a3/)
+公开验证记录比较了七次 FFI 液氢试验及 210 个匹配样本。六个障碍物演示使用合成输入。现场与传感器性能须另行验证。v0.1.0a3 软件存档已在 Zenodo 注册。 [验证记录](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25074645) 项目报告称，使用公开的 0.1.0a3 wheel，在 Windows x64 与 Python 3.12 环境中复现了全部六个合成障碍物案例。 [PyPI 0.1.0a3](https://pypi.org/project/swiftflow-dispersion/0.1.0a3/) GitHub 研究预发行版 v0.1.0a4 公开了基于 BAM 简化双建筑布局的 96 个低温蒸气筛选模拟和 24 个与 OpenFOAM 参考模型的等温对比案例。项目报告 207 项回归测试通过。耦合低温 CFD 和现场报警性能超出此次比较范围。 [v0.1.0a4](https://github.com/lyullee/SwiftFlowDispersion/releases/tag/v0.1.0a4) · [BAM](https://github.com/lyullee/SwiftFlowDispersion/tree/v0.1.0a4/research/bam-screening)
 
 ### [plumeswift](https://github.com/lyullee/plumeswift)
 

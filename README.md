@@ -221,7 +221,7 @@ The earlier Java/Spring Boot SAGA implementation, preserved as a separate source
 
 MIT-licensed research software for time-resolved 3D hydrogen dispersion around obstacles. It combines diagnostic wind fields with finite-volume transport and optional cryogenic source physics.
 
-The reported FFI comparison covers seven liquid-hydrogen trials and 210 matched samples. The six obstacle demonstrations use synthetic inputs. Site and sensor performance require separate validation. The v0.1.0a3 software archive is registered on Zenodo. [Validation record](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25074645) The project reports reproducing all six synthetic obstacle cases from the public 0.1.0a3 wheel on Windows x64 with Python 3.12. [PyPI 0.1.0a3](https://pypi.org/project/swiftflow-dispersion/0.1.0a3/)
+The reported FFI comparison covers seven liquid-hydrogen trials and 210 matched samples. The six obstacle demonstrations use synthetic inputs. Site and sensor performance require separate validation. The v0.1.0a3 software archive is registered on Zenodo. [Validation record](https://github.com/lyullee/SwiftFlowDispersion/blob/v0.1.0a2/docs/VALIDATION.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25074645) The project reports reproducing all six synthetic obstacle cases from the public 0.1.0a3 wheel on Windows x64 with Python 3.12. [PyPI 0.1.0a3](https://pypi.org/project/swiftflow-dispersion/0.1.0a3/) The GitHub research pre-release v0.1.0a4 documents 96 cold-vapor screening simulations and 24 isothermal comparisons with an OpenFOAM-based reference on a simplified BAM two-building layout. The project reports 207 passing regression tests. Coupled cryogenic CFD and site alarm performance remain outside the comparison. [v0.1.0a4](https://github.com/lyullee/SwiftFlowDispersion/releases/tag/v0.1.0a4) · [BAM](https://github.com/lyullee/SwiftFlowDispersion/tree/v0.1.0a4/research/bam-screening)
 
 ### [plumeswift](https://github.com/lyullee/plumeswift)
 
@@ -442,4 +442,4 @@ For research collaboration, hydrogen-safety modelling or scientific-software dis
 
 Consult each repository's licence, citation metadata/DOI, data policy and validation record before reuse. The descriptions here preserve the repositories' stated research boundaries; they do not independently certify safety-related outputs.
 
-<sub>Public-repository review: 2026-12-12 · 41 research projects + profile and website repositories (43 public repositories).</sub>
+<sub>Public-repository review: 2026-12-18 · 41 research projects + profile and website repositories (43 public repositories).</sub>
