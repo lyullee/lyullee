@@ -136,7 +136,7 @@ PRISM-DynaSenseは加圧水素放出、遅延着火、上流隔離、下流残�
 
 ### [ress-ammonia-safety-portfolios](https://github.com/lyullee/ress-ammonia-safety-portfolios)
 
-アンモニア供給の安全性を扱うモデル研究の CC BY 4.0 アーカイブです。v1.1.0 では補足手法の PDF、集計結果の抜粋、図を公開しています。研究の仮定のもとで、対策の組合せごとにリスク目標の達成範囲とモデル上の費用を比較します。 リリース ZIP の一覧にある 74 ファイルすべてでチェックサムが一致しました。公開資料で報告された表と図を照合できます。モデル全体の再実行には公開範囲外の入力とコードが必要です。旧版 v1.0.0 には韓国ウォン建ての集計結果が含まれます。 [v1.1.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.1.0) · [Zenodo](https://doi.org/10.5281/zenodo.25114459) · [v1.0.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.0.0)
+アンモニア供給の安全性を扱うモデル研究の CC BY 4.0 アーカイブです。v1.1.0 では補足手法の PDF、集計結果の抜粋、図を公開しています。研究の仮定のもとで、対策の組合せごとにリスク目標の達成範囲とモデル上の費用を比較します。 リリース ZIP の一覧にある 74 ファイルすべてでチェックサムが一致しました。公開資料で報告された表と図を照合できます。モデル全体の再実行には公開範囲外の入力とコードが必要です。旧版 v1.0.0 には韓国ウォン建ての集計結果が含まれます。 [v1.1.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.1.0) · [Zenodo](https://doi.org/10.5281/zenodo.25114459) · [v1.0.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.0.0) v1.2.0 は、高流量条件でのリスク目標達成、対策カタログの費用、留保条件での比較を確認するため、算出済みのリスク・費用データ、図の入力データ、検証コードを提供します。検証は算出済みデータと固定の割り当てから始まります。放出源と拡散のシミュレーションは公開範囲外です。リリースの一覧に記載された16ファイルのチェックサムがすべて一致しました。 [v1.2.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.2.0)
 
 ### [ammonia-supply-risk](https://github.com/lyullee/ammonia-supply-risk)
 

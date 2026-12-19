@@ -136,7 +136,7 @@ PRISM-DynaSense는 가압 수소 방출→지연 점화→상류 격리→하류
 
 ### [ress-ammonia-safety-portfolios](https://github.com/lyullee/ress-ammonia-safety-portfolios)
 
-암모니아 공급 안전 모형 연구의 CC BY 4.0 아카이브입니다. v1.1.0은 보충 방법론 PDF, 선별된 집계 결과와 그림을 제공합니다. 연구 가정에 따라 포트폴리오별 위험 목표 충족 범위와 모형 비용을 비교합니다. 릴리스 ZIP 명세의 74개 파일이 모두 체크섬과 일치했습니다. 공개 자료로 보고된 표와 그림을 대조할 수 있습니다. 모형 전체를 재실행하려면 공개 범위 밖의 입력과 코드가 필요합니다. 기존 v1.0.0은 원화 기준 집계 결과를 제공합니다. [v1.1.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.1.0) · [Zenodo](https://doi.org/10.5281/zenodo.25114459) · [v1.0.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.0.0)
+암모니아 공급 안전 모형 연구의 CC BY 4.0 아카이브입니다. v1.1.0은 보충 방법론 PDF, 선별된 집계 결과와 그림을 제공합니다. 연구 가정에 따라 포트폴리오별 위험 목표 충족 범위와 모형 비용을 비교합니다. 릴리스 ZIP 명세의 74개 파일이 모두 체크섬과 일치했습니다. 공개 자료로 보고된 표와 그림을 대조할 수 있습니다. 모형 전체를 재실행하려면 공개 범위 밖의 입력과 코드가 필요합니다. 기존 v1.0.0은 원화 기준 집계 결과를 제공합니다. [v1.1.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.1.0) · [Zenodo](https://doi.org/10.5281/zenodo.25114459) · [v1.0.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.0.0) v1.2.0은 고유량 조건의 위험 목표 달성 여부, 포트폴리오 카탈로그 비용, 별도 평가 조건의 비교를 확인할 수 있도록 산출된 위험·비용 데이터, 그림 입력 자료, 검증 코드를 제공합니다. 검증은 산출 데이터와 고정된 카탈로그 배정에서 시작합니다. 방출원 및 확산 모의는 공개 범위 밖입니다. 릴리스 명세에 있는 파일 16개의 체크섬이 모두 일치했습니다. [v1.2.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.2.0)
 
 ### [ammonia-supply-risk](https://github.com/lyullee/ammonia-supply-risk)
 

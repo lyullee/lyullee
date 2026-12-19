@@ -136,7 +136,7 @@ PRISM-DynaSense是本地研究工具，计算加压氢气释放、延迟点火�
 
 ### [ress-ammonia-safety-portfolios](https://github.com/lyullee/ress-ammonia-safety-portfolios)
 
-氨供应安全建模研究档案采用 CC BY 4.0 许可。v1.1.0 提供补充方法 PDF、选录的汇总结果和图件。研究在其假设下比较各方案组合的风险目标覆盖率和模型估算成本。 发布 ZIP 清单所列 74 个文件的校验和均匹配。公开资料可用于核对报告中的表格和图件。完整重跑模型需要公开档案范围之外的输入和代码。早期版本 v1.0.0 提供以韩元计的汇总结果。 [v1.1.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.1.0) · [Zenodo](https://doi.org/10.5281/zenodo.25114459) · [v1.0.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.0.0)
+氨供应安全建模研究档案采用 CC BY 4.0 许可。v1.1.0 提供补充方法 PDF、选录的汇总结果和图件。研究在其假设下比较各方案组合的风险目标覆盖率和模型估算成本。 发布 ZIP 清单所列 74 个文件的校验和均匹配。公开资料可用于核对报告中的表格和图件。完整重跑模型需要公开档案范围之外的输入和代码。早期版本 v1.0.0 提供以韩元计的汇总结果。 [v1.1.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.1.0) · [Zenodo](https://doi.org/10.5281/zenodo.25114459) · [v1.0.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.0.0) v1.2.0 提供衍生风险与成本数据、绘图输入和验证代码，用于核对高流量条件下的风险目标达成情况、方案目录成本及留出条件对比。验证以衍生数据和固定目录分配为起点。源项和扩散模拟不在公开范围内。发布清单中 16 个文件的校验和均匹配。 [v1.2.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.2.0)
 
 ### [ammonia-supply-risk](https://github.com/lyullee/ammonia-supply-risk)
 
