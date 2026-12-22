@@ -12,6 +12,7 @@
 [소개](#소개)
 [새 공개 응용 프로그램](#새-공개-응용-프로그램) · [프로젝트](#프로젝트)
 [연락 및 연구 활용](#연락-및-연구-활용)
+[주요 학술논문](#주요-학술논문)
 <!-- readme-navigation:end -->
 
 ## 소개
@@ -22,7 +23,27 @@
 
 최근에는 공정 이상 탐지, 인적 신뢰도, 위험기반검사와 바이오메탄 TEA·부분 환경 회계까지 연구 도구를 확장하고 있습니다.
 
-> 이 페이지는 영어 메인 README의 현지화된 프로젝트 안내입니다. 41개 프로젝트의 목적·기능·근거 범위를 요약하며 상세 기술 설명은 영어 메인과 각 저장소에서 확인할 수 있습니다. 검토일: 2026-12-19. 이번 프로필 수정에서 검증 계산을 독립적으로 재실행하지 않았습니다.
+> 이 페이지는 영어 메인 README의 현지화된 프로젝트 안내입니다. 41개 프로젝트의 목적·기능·근거 범위를 요약하며 상세 기술 설명은 영어 메인과 각 저장소에서 확인할 수 있습니다. 검토일: 2026-12-22. 이번 프로필 수정에서 검증 계산을 독립적으로 재실행하지 않았습니다.
+
+## 주요 학술논문
+
+<!-- publications:start -->
+### [Verification of slabx against SLAB and conditional evaluation of the dense-gas dispersion model for LNG pool releases](https://doi.org/10.1016/j.jlp.2026.106239)
+
+**Ugwiyeon Lee**, HakRae Kim, Jeongseok Oh, Jin-Han Lee · 제1저자 · SCIE · Journal of Loss Prevention in the Process Industries, 105 (Part 2), 106239 (2027)
+
+원본 SLAB과 매뉴얼 예제 5건 및 무작위 입력 108건을 비교했습니다. LNG 풀 시험 10건의 폭발하한계(LFL) 거리 평가에서 기준 방출원 가정하에 FAC2 0.90을 얻었으며 전이 구간과 적용 범위의 한계를 제시했습니다.
+
+논문 소프트웨어 · [slabx](https://github.com/lyullee/slabx) · [v1.0.6 archive](https://doi.org/10.5281/zenodo.22054073)
+
+### [Selecting classical and quantum estimators for rare events in hydrogen process safety risk assessment](https://doi.org/10.1016/j.jlp.2026.106263)
+
+**Ugwiyeon Lee**, Seong-Yun Bae, Hakrae Kim, Jungsu Lee, Jinseo Kim · 제1저자 · SCIE · Journal of Loss Prevention in the Process Industries, 106, 106263 (2027)
+
+LPG, HyRAM+ 및 HELPR 사례를 통해 고전·양자 희귀사건 추정기를 비교했습니다. 동일 정밀도와 구현 비용을 고려한 추정기 선택 기준을 검토하고 이상적 질의 비교 및 실제 모집단 추정의 한계를 제시했습니다. HELPR 중요도 표본추출에서 추정 분산이 약 21분의 1로 감소했다고 보고했습니다. 실제 모집단 추정 정확도와 전체 계산 비용은 추가 검증이 필요합니다.
+
+관련 소프트웨어 · [qsafety-qae](https://github.com/lyullee/qsafety-qae)
+<!-- publications:end -->
 
 ## 새 공개 응용 프로그램
 
@@ -197,7 +218,7 @@ Java 21/Spring Boot 기반 SAGA 초기 구현을 독립 보존합니다. Tika, L
 
 ### [slabx](https://github.com/lyullee/slabx)
 
-SLAB 고밀도 가스 확산 모델을 Python으로 재구현했습니다. 증발 풀·수평/수직 제트·순간 방출·plume–puff 전이와 선택적 열전달·액적·실유체 확장을 제공합니다. 원본 Fortran 비교 및 현장·풍동 시험 38개 평가를 문서화하며 관측 데이터 일부는 별도 확보해야 합니다.
+SLAB 고밀도 가스 확산 모델을 Python으로 재구현했습니다. 증발 풀·수평/수직 제트·순간 방출·plume–puff 전이와 선택적 열전달·액적·실유체 확장을 제공합니다. 원본 Fortran 비교 및 논문의 고유 시험 37건에서 얻은 평가 지표 기록 38건를 문서화하며 관측 데이터 일부는 별도 확보해야 합니다. [DOI](https://doi.org/10.1016/j.jlp.2026.106239)
 
 ### [slabx-lh2](https://github.com/lyullee/slabx-lh2)
 
@@ -240,7 +261,7 @@ LPG 탱크 압력 상승과 벽 온도에서 열유입·유효 화염 접촉면�
 
 ### [qsafety-qae](https://github.com/lyullee/qsafety-qae)
 
-유한 혼합 안전·신뢰성 확률에서 정확 가중합·Monte Carlo·이상적 최대우도 QAE를 비교합니다. NumPy 코어, CSV/CLI, Qiskit·Grover·Aer 검증과 선택적 IBM 실행을 제공합니다. 같은 오라클 질의 예산을 비교하며 이상적 결과를 하드웨어 양자 우위와 구분합니다.
+유한 혼합 안전·신뢰성 확률에서 정확 가중합·Monte Carlo·이상적 최대우도 QAE를 비교합니다. NumPy 코어, CSV/CLI, Qiskit·Grover·Aer 검증과 선택적 IBM 실행을 제공합니다. 같은 오라클 질의 예산을 비교하며 이상적 결과를 하드웨어 양자 우위와 구분합니다. [DOI](https://doi.org/10.1016/j.jlp.2026.106263)
 
 ### [psa-qae-resource-audit](https://github.com/lyullee/psa-qae-resource-audit)
 

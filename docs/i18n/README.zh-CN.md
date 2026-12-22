@@ -12,6 +12,7 @@
 [关于我](#关于我)
 [新增公开应用](#新增公开应用) · [项目](#项目)
 [联系与研究使用](#联系与研究使用)
+[代表性学术论文](#代表性学术论文)
 <!-- readme-navigation:end -->
 
 ## 关于我
@@ -22,7 +23,27 @@
 
 近期工具还扩展到过程异常监测、人因可靠性、风险检验及生物甲烷TEA与部分环境核算。
 
-> 本页是英文主 README 的本地化项目指南，概述41个项目的目标、功能和证据边界。详细技术信息请参阅英文主页和各项目仓库。审查日期：2026-12-19；此次简介更新未独立重新运行验证计算。
+> 本页是英文主 README 的本地化项目指南，概述41个项目的目标、功能和证据边界。详细技术信息请参阅英文主页和各项目仓库。审查日期：2026-12-22；此次简介更新未独立重新运行验证计算。
+
+## 代表性学术论文
+
+<!-- publications:start -->
+### [Verification of slabx against SLAB and conditional evaluation of the dense-gas dispersion model for LNG pool releases](https://doi.org/10.1016/j.jlp.2026.106239)
+
+**Ugwiyeon Lee**, HakRae Kim, Jeongseok Oh, Jin-Han Lee · 第一作者 · SCIE · Journal of Loss Prevention in the Process Industries, 105 (Part 2), 106239 (2027)
+
+采用原版 SLAB 对5个手册案例和108个随机输入进行核对。在基准源项假设下，对10个 LNG 池释放试验的爆炸下限距离进行评价，FAC2 为0.90，并讨论转换区间与适用范围。
+
+论文软件 · [slabx](https://github.com/lyullee/slabx) · [v1.0.6 archive](https://doi.org/10.5281/zenodo.22054073)
+
+### [Selecting classical and quantum estimators for rare events in hydrogen process safety risk assessment](https://doi.org/10.1016/j.jlp.2026.106263)
+
+**Ugwiyeon Lee**, Seong-Yun Bae, Hakrae Kim, Jungsu Lee, Jinseo Kim · 第一作者 · SCIE · Journal of Loss Prevention in the Process Industries, 106, 106263 (2027)
+
+利用 LPG、HyRAM+ 和 HELPR 案例比较经典与量子稀有事件估计器。研究考察相同精度和实现成本下的估计器选择，并指出理想查询比较及实际总体估计的局限。 论文报告 HELPR 重要性抽样使估计方差降低至约原来的 1/21。实际总体估计精度与端到端成本仍需验证。
+
+相关软件 · [qsafety-qae](https://github.com/lyullee/qsafety-qae)
+<!-- publications:end -->
 
 ## 新增公开应用
 
@@ -197,7 +218,7 @@ PSA-Dyna是一维非等温多组分PSA/VPSA动态模型，包含有限体积床�
 
 ### [slabx](https://github.com/lyullee/slabx)
 
-SLAB重气扩散模型的Python重实现，支持蒸发池、水平/上升射流、瞬时释放及羽流到烟团转换。可选液滴、地面传热和真实流体扩展与原版复现路径分离。记录了Fortran比较及38个现场/风洞试验评估；部分观测数据须另行获取。
+SLAB重气扩散模型的Python重实现，支持蒸发池、水平/上升射流、瞬时释放及羽流到烟团转换。可选液滴、地面传热和真实流体扩展与原版复现路径分离。记录了Fortran比较及论文中37个独立试验的38项终点评估记录；部分观测数据须另行获取。 [DOI](https://doi.org/10.1016/j.jlp.2026.106239)
 
 ### [slabx-lh2](https://github.com/lyullee/slabx-lh2)
 
@@ -240,7 +261,7 @@ SLAB重气扩散模型的Python重实现，支持蒸发池、水平/上升射流
 
 ### [qsafety-qae](https://github.com/lyullee/qsafety-qae)
 
-对有限混合安全/可靠性概率比较精确加权计算、Monte Carlo和理想最大似然QAE。提供NumPy核心、CSV/CLI、Qiskit/Grover/Aer验证和可选IBM运行。相同预言机查询预算下的理想结果不代表硬件量子优势。
+对有限混合安全/可靠性概率比较精确加权计算、Monte Carlo和理想最大似然QAE。提供NumPy核心、CSV/CLI、Qiskit/Grover/Aer验证和可选IBM运行。相同预言机查询预算下的理想结果不代表硬件量子优势。 [DOI](https://doi.org/10.1016/j.jlp.2026.106263)
 
 ### [psa-qae-resource-audit](https://github.com/lyullee/psa-qae-resource-audit)
 

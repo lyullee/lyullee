@@ -12,6 +12,7 @@
 [À propos](#à-propos)
 [Nouvelles applications publiques](#nouvelles-applications-publiques) · [Projets](#projets)
 [Contact et utilisation scientifique](#contact-et-utilisation-scientifique)
+[Publications scientifiques sélectionnées](#publications-scientifiques-sélectionnées)
 <!-- readme-navigation:end -->
 
 ## À propos
@@ -22,7 +23,27 @@ Mes travaux couvrent aussi la présélection des systèmes d’ammoniac, la sép
 
 Mes outils couvrent désormais aussi la surveillance des procédés, la fiabilité humaine, l’inspection fondée sur le risque et la TEA/comptabilité environnementale partielle du biométhane.
 
-> Guide localisé du README principal en anglais : objectifs, fonctions et limites des preuves pour 41 projets. Les détails techniques figurent dans la version anglaise et les dépôts. Revue : 2026-12-19 ; les calculs de validation n’ont pas été réexécutés indépendamment pour cette mise à jour.
+> Guide localisé du README principal en anglais : objectifs, fonctions et limites des preuves pour 41 projets. Les détails techniques figurent dans la version anglaise et les dépôts. Revue : 2026-12-22 ; les calculs de validation n’ont pas été réexécutés indépendamment pour cette mise à jour.
+
+## Publications scientifiques sélectionnées
+
+<!-- publications:start -->
+### [Verification of slabx against SLAB and conditional evaluation of the dense-gas dispersion model for LNG pool releases](https://doi.org/10.1016/j.jlp.2026.106239)
+
+**Ugwiyeon Lee**, HakRae Kim, Jeongseok Oh, Jin-Han Lee · Premier auteur · SCIE · Journal of Loss Prevention in the Process Industries, 105 (Part 2), 106239 (2027)
+
+Cinq exemples du manuel et 108 entrées aléatoires ont été comparés au SLAB original. Pour dix essais de nappes de GNL, l’évaluation de la distance à la limite inférieure d’inflammabilité donne un FAC2 de 0,90 sous les hypothèses de source de référence. Les limites de transition et d’applicabilité sont documentées.
+
+Logiciel de l’article · [slabx](https://github.com/lyullee/slabx) · [v1.0.6 archive](https://doi.org/10.5281/zenodo.22054073)
+
+### [Selecting classical and quantum estimators for rare events in hydrogen process safety risk assessment](https://doi.org/10.1016/j.jlp.2026.106263)
+
+**Ugwiyeon Lee**, Seong-Yun Bae, Hakrae Kim, Jungsu Lee, Jinseo Kim · Premier auteur · SCIE · Journal of Loss Prevention in the Process Industries, 106, 106263 (2027)
+
+Compare des estimateurs classiques et quantiques d’événements rares sur des exemples LPG, HyRAM+ et HELPR. L’étude examine le choix à précision comparable et le coût d’implémentation, ainsi que les limites des requêtes idéales et de l’estimation de la population réelle. L’échantillonnage préférentiel de HELPR a réduit la variance estimée d’un facteur d’environ 21. La précision pour la population réelle et le coût de bout en bout restent à vérifier.
+
+Logiciel associé · [qsafety-qae](https://github.com/lyullee/qsafety-qae)
+<!-- publications:end -->
 
 ## Nouvelles applications publiques
 
@@ -197,7 +218,7 @@ Outils Python modulaires de recherche pour champs de vent 3D autour du terrain/o
 
 ### [slabx](https://github.com/lyullee/slabx)
 
-Réimplémentation Python du modèle SLAB : nappes évaporantes, jets horizontaux/ascendants, rejets instantanés et transition panache/bouffée. Extensions optionnelles de gouttelettes, transfert au sol et propriétés réelles séparées du chemin historique. Comparaisons Fortran et évaluation sur 38 essais de terrain/soufflerie ; certaines observations sont à obtenir séparément.
+Réimplémentation Python du modèle SLAB : nappes évaporantes, jets horizontaux/ascendants, rejets instantanés et transition panache/bouffée. Extensions optionnelles de gouttelettes, transfert au sol et propriétés réelles séparées du chemin historique. Comparaisons Fortran et évaluation publiée de 38 enregistrements de critères issus de 37 essais distincts ; certaines observations sont à obtenir séparément. [DOI](https://doi.org/10.1016/j.jlp.2026.106239)
 
 ### [slabx-lh2](https://github.com/lyullee/slabx-lh2)
 
@@ -240,7 +261,7 @@ Archive reproductible sur l’énergétique locale de l’hydrogène et sa mobil
 
 ### [qsafety-qae](https://github.com/lyullee/qsafety-qae)
 
-Compare probabilités pondérées exactes, Monte Carlo et QAE idéale à maximum de vraisemblance pour des mélanges finis de sécurité/fiabilité. Cœur NumPy, CSV/CLI, contrôles Qiskit/Grover/Aer et exécution IBM facultative. Les budgets de requêtes sont comparables, mais les résultats idéaux ne démontrent pas un avantage quantique matériel.
+Compare probabilités pondérées exactes, Monte Carlo et QAE idéale à maximum de vraisemblance pour des mélanges finis de sécurité/fiabilité. Cœur NumPy, CSV/CLI, contrôles Qiskit/Grover/Aer et exécution IBM facultative. Les budgets de requêtes sont comparables, mais les résultats idéaux ne démontrent pas un avantage quantique matériel. [DOI](https://doi.org/10.1016/j.jlp.2026.106263)
 
 ### [psa-qae-resource-audit](https://github.com/lyullee/psa-qae-resource-audit)
 

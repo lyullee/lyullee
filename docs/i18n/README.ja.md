@@ -12,6 +12,7 @@
 [自己紹介](#自己紹介)
 [新しい公開アプリケーション](#新しい公開アプリケーション) · [プロジェクト](#プロジェクト)
 [連絡先と研究利用](#連絡先と研究利用)
+[主要学術論文](#主要学術論文)
 <!-- readme-navigation:end -->
 
 ## 自己紹介
@@ -22,7 +23,27 @@
 
 プロセス異常監視、人間信頼性、リスクベース検査、バイオメタンTEAと部分環境会計にも研究を拡張しています。
 
-> 英語版メインREADMEをもとにした各言語向けガイドです。41プロジェクトの目的・機能・根拠の範囲を要約しています。詳細は英語版と各リポジトリをご参照ください。確認日：2026-12-19。今回の更新では検証計算を独立に再実行していません。
+> 英語版メインREADMEをもとにした各言語向けガイドです。41プロジェクトの目的・機能・根拠の範囲を要約しています。詳細は英語版と各リポジトリをご参照ください。確認日：2026-12-22。今回の更新では検証計算を独立に再実行していません。
+
+## 主要学術論文
+
+<!-- publications:start -->
+### [Verification of slabx against SLAB and conditional evaluation of the dense-gas dispersion model for LNG pool releases](https://doi.org/10.1016/j.jlp.2026.106239)
+
+**Ugwiyeon Lee**, HakRae Kim, Jeongseok Oh, Jin-Han Lee · 筆頭著者 · SCIE · Journal of Loss Prevention in the Process Industries, 105 (Part 2), 106239 (2027)
+
+SLAB 原版に対しマニュアル事例5件と無作為入力108件を照合しました。LNG プール試験10件の爆発下限界距離の評価では基準放出源条件で FAC2 が0.90となり、遷移区間と適用範囲の限界も示しました。
+
+論文のソフトウェア · [slabx](https://github.com/lyullee/slabx) · [v1.0.6 archive](https://doi.org/10.5281/zenodo.22054073)
+
+### [Selecting classical and quantum estimators for rare events in hydrogen process safety risk assessment](https://doi.org/10.1016/j.jlp.2026.106263)
+
+**Ugwiyeon Lee**, Seong-Yun Bae, Hakrae Kim, Jungsu Lee, Jinseo Kim · 筆頭著者 · SCIE · Journal of Loss Prevention in the Process Industries, 106, 106263 (2027)
+
+LPG、HyRAM+、HELPR の事例で古典・量子の稀少事象推定法を比較しました。同等精度と実装費用を考慮した推定法選択を検討し、理想的な問い合わせ比較と実母集団推定の限界を示しています。 HELPR の重要度サンプリングで推定分散が約21分の1に低下したと報告しています。実母集団の推定精度と全工程の費用には追加検証が必要です。
+
+関連ソフトウェア · [qsafety-qae](https://github.com/lyullee/qsafety-qae)
+<!-- publications:end -->
 
 ## 新しい公開アプリケーション
 
@@ -197,7 +218,7 @@ API-RP-581リスクベース検査計算を独立作成した非公式Python実�
 
 ### [slabx](https://github.com/lyullee/slabx)
 
-SLAB重ガス拡散モデルのPython再実装です。蒸発プール、水平・上昇噴流、瞬時放出、plume–puff遷移を扱い、液滴・地面伝熱・実流体拡張を再現経路と分離します。Fortran比較と38の現場・風洞試験評価を記録し、一部の観測資料は別途必要です。
+SLAB重ガス拡散モデルのPython再実装です。蒸発プール、水平・上昇噴流、瞬時放出、plume–puff遷移を扱い、液滴・地面伝熱・実流体拡張を再現経路と分離します。Fortran比較と論文における37の独立試験の38評価指標記録を記録し、一部の観測資料は別途必要です。 [DOI](https://doi.org/10.1016/j.jlp.2026.106239)
 
 ### [slabx-lh2](https://github.com/lyullee/slabx-lh2)
 
@@ -240,7 +261,7 @@ LH₂タンクの自己加圧、PSV開閉・放出、フラッシュ・出口熱
 
 ### [qsafety-qae](https://github.com/lyullee/qsafety-qae)
 
-有限混合の安全・信頼性確率で厳密加重計算、Monte Carlo、理想的最尤QAEを比較します。NumPyコア、CSV/CLI、Qiskit・Grover・Aer検証と任意IBM実行を提供します。同一オラクル問い合わせ予算での理想結果は実機の量子優位ではありません。
+有限混合の安全・信頼性確率で厳密加重計算、Monte Carlo、理想的最尤QAEを比較します。NumPyコア、CSV/CLI、Qiskit・Grover・Aer検証と任意IBM実行を提供します。同一オラクル問い合わせ予算での理想結果は実機の量子優位ではありません。 [DOI](https://doi.org/10.1016/j.jlp.2026.106263)
 
 ### [psa-qae-resource-audit](https://github.com/lyullee/psa-qae-resource-audit)
 

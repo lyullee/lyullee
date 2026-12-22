@@ -15,6 +15,7 @@
 [Project guide](#project-guide) · [New public applications](#new-public-applications)
 [How the projects connect](#how-the-projects-connect) · [Tools and research practice](#tools-and-research-practice)
 [Contact and research use](#contact-and-research-use)
+[Selected journal publications](#selected-journal-publications)
 <!-- readme-navigation:end -->
 
 ## About me
@@ -24,6 +25,26 @@ I am **Ugwiyeon Lee (Lyul Lee)**, affiliated with **Korea Gas Safety Corporation
 My public portfolio spans several scales: dynamic hydrogen-refuelling equipment, liquid-hydrogen networks and PSA/VPSA separation; ammonia supply-system screening; process-signal monitoring, human reliability and risk-based inspection; biomethane techno-economic and partial environmental analysis; release, pool, dispersion, and fire analysis; document-grounded safety assistants; atomistic hydrogen energetics; and quantum-computing methods for probability estimation and cryogenic-materials research. I connect these areas through explicit model contracts and reproducibility records rather than treating a calculated number as a complete engineering conclusion.
 
 I focus on **traceable scientific computing**: mass and energy accounting, numerical convergence, comparison with reference implementations, independent experimental checks, and versioned data provenance. I distinguish software verification from physical validation, historical model reproduction from new extensions, and simulator results from real-device measurements. Where the evidence is incomplete, I aim to make that boundary visible.
+
+## Selected journal publications
+
+<!-- publications:start -->
+### [Verification of slabx against SLAB and conditional evaluation of the dense-gas dispersion model for LNG pool releases](https://doi.org/10.1016/j.jlp.2026.106239)
+
+**Ugwiyeon Lee**, HakRae Kim, Jeongseok Oh, Jin-Han Lee · First author · SCIE · Journal of Loss Prevention in the Process Industries, 105 (Part 2), 106239 (2027)
+
+Five manual cases and 108 randomized inputs were checked against the original SLAB implementation. For ten LNG pool trials, the primary LFL-distance evaluation yielded FAC2 0.90 under the baseline source assumptions. The article documents transition and applicability limits.
+
+Software · [slabx](https://github.com/lyullee/slabx) · [v1.0.6 archive](https://doi.org/10.5281/zenodo.22054073)
+
+### [Selecting classical and quantum estimators for rare events in hydrogen process safety risk assessment](https://doi.org/10.1016/j.jlp.2026.106263)
+
+**Ugwiyeon Lee**, Seong-Yun Bae, Hakrae Kim, Jungsu Lee, Jinseo Kim · First author · SCIE · Journal of Loss Prevention in the Process Industries, 106, 106263 (2027)
+
+Compares classical and quantum rare-event estimators using LPG, HyRAM+ and HELPR examples. The study examines estimator selection at matched precision and implementation cost, and reports limitations of ideal-query comparisons and physical population estimation. The paper reports about a 21-fold reduction in estimated variance with HELPR importance sampling. Actual population-estimation accuracy and end-to-end cost remain unverified.
+
+Related software · [qsafety-qae](https://github.com/lyullee/qsafety-qae)
+<!-- publications:end -->
 
 ## Project guide
 
@@ -240,7 +261,7 @@ A Python reimplementation of the SLAB dense-gas dispersion model, with inspectab
 
 - **Capabilities:** evaporating pools, horizontal and rising vertical jets, instantaneous releases, and the original plume-to-puff transition.
 - **Extensions:** optional rainout, finite-rate evaporation, added mass, ground heat transfer and real-fluid properties are separated from the reproduction path.
-- **Evidence:** compared with the original Fortran and evaluated against 38 field and wind-tunnel trials. Some observation data must be obtained separately; applicability follows the documented physical assumptions and benchmark conditions.
+- **Evidence:** compared with the original Fortran and evaluated in the published study using 38 endpoint records from 37 unique trials. Some observation data must be obtained separately; applicability follows the documented physical assumptions and benchmark conditions. [DOI](https://doi.org/10.1016/j.jlp.2026.106239)
 
 ### [slabx-lh2](https://github.com/lyullee/slabx-lh2)
 
@@ -369,7 +390,7 @@ A research package for quantum amplitude estimation on finite-mixture safety and
 
 - **Capabilities:** exact weighted probabilities, classical Monte Carlo and ideal maximum-likelihood QAE comparisons at equivalent oracle-query budgets; Qiskit state preparation, Grover checks and Aer simulation.
 - **Reproduction:** a NumPy-only core, CSV/CLI interface and optional circuit/IBM dependencies let examples run without a QPU.
-- **Boundary:** the probability model, estimator, circuit validation and opt-in hardware execution remain separate. Ideal-estimator results are not a demonstration of hardware quantum advantage.
+- **Boundary:** the probability model, estimator, circuit validation and opt-in hardware execution remain separate. Ideal-estimator results are not a demonstration of hardware quantum advantage. [DOI](https://doi.org/10.1016/j.jlp.2026.106263)
 
 ### [psa-qae-resource-audit](https://github.com/lyullee/psa-qae-resource-audit)
 
@@ -442,4 +463,4 @@ For research collaboration, hydrogen-safety modelling or scientific-software dis
 
 Consult each repository's licence, citation metadata/DOI, data policy and validation record before reuse. The descriptions here preserve the repositories' stated research boundaries; they do not independently certify safety-related outputs.
 
-<sub>Public-repository review: 2026-12-19 · 41 research projects + profile and website repositories (43 public repositories).</sub>
+<sub>Public-repository review: 2026-12-22 · 41 research projects + profile and website repositories (43 public repositories).</sub>

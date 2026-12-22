@@ -12,6 +12,7 @@
 [Über mich](#über-mich)
 [Neue öffentliche Anwendungen](#neue-öffentliche-anwendungen) · [Projekte](#projekte)
 [Kontakt und wissenschaftliche Nutzung](#kontakt-und-wissenschaftliche-nutzung)
+[Ausgewählte Fachpublikationen](#ausgewählte-fachpublikationen)
 <!-- readme-navigation:end -->
 
 ## Über mich
@@ -22,7 +23,27 @@ Weitere Themen sind Ammoniakversorgung, dynamische PSA/VPSA-Trennung sowie zeita
 
 Hinzugekommen sind Prozessüberwachung, menschliche Zuverlässigkeit, risikobasierte Inspektion sowie Biomethan-TEA und partielle Umweltbilanzierung.
 
-> Lokalisierter Leitfaden zum englischen Haupt-README mit Zielen, Funktionen und Evidenzgrenzen aller 41 Projekte. Technische Einzelheiten stehen im englischen Text und in den Repositories. Prüfdatum: 2026-12-19; Validierungsrechnungen wurden für diese Profiländerung nicht unabhängig wiederholt.
+> Lokalisierter Leitfaden zum englischen Haupt-README mit Zielen, Funktionen und Evidenzgrenzen aller 41 Projekte. Technische Einzelheiten stehen im englischen Text und in den Repositories. Prüfdatum: 2026-12-22; Validierungsrechnungen wurden für diese Profiländerung nicht unabhängig wiederholt.
+
+## Ausgewählte Fachpublikationen
+
+<!-- publications:start -->
+### [Verification of slabx against SLAB and conditional evaluation of the dense-gas dispersion model for LNG pool releases](https://doi.org/10.1016/j.jlp.2026.106239)
+
+**Ugwiyeon Lee**, HakRae Kim, Jeongseok Oh, Jin-Han Lee · Erstautor · SCIE · Journal of Loss Prevention in the Process Industries, 105 (Part 2), 106239 (2027)
+
+Fünf Handbuchbeispiele und 108 Zufallseingaben wurden mit dem ursprünglichen SLAB verglichen. Zehn LNG-Lachenversuche ergaben für die Distanz zur unteren Explosionsgrenze unter den Basis-Quellannahmen FAC2 = 0,90. Übergangs- und Anwendungsgrenzen sind dokumentiert.
+
+Software zum Artikel · [slabx](https://github.com/lyullee/slabx) · [v1.0.6 archive](https://doi.org/10.5281/zenodo.22054073)
+
+### [Selecting classical and quantum estimators for rare events in hydrogen process safety risk assessment](https://doi.org/10.1016/j.jlp.2026.106263)
+
+**Ugwiyeon Lee**, Seong-Yun Bae, Hakrae Kim, Jungsu Lee, Jinseo Kim · Erstautor · SCIE · Journal of Loss Prevention in the Process Industries, 106, 106263 (2027)
+
+Vergleicht klassische und Quanten-Schätzer seltener Ereignisse anhand von LPG, HyRAM+ und HELPR. Untersucht werden Auswahl bei vergleichbarer Genauigkeit, Implementierungskosten sowie Grenzen idealer Abfragevergleiche und der Schätzung realer Grundgesamtheiten. Für HELPR berichtet die Studie eine etwa 21-fache Verringerung der geschätzten Varianz durch Importance Sampling. Die Schätzgenauigkeit der realen Grundgesamtheit und die Gesamtkosten bedürfen weiterer Prüfung.
+
+Verwandte Software · [qsafety-qae](https://github.com/lyullee/qsafety-qae)
+<!-- publications:end -->
 
 ## Neue öffentliche Anwendungen
 
@@ -197,7 +218,7 @@ Modulare Python-Forschungswerkzeuge für 3D-Windfelder um Gelände/Hindernisse u
 
 ### [slabx](https://github.com/lyullee/slabx)
 
-Python-Neuimplementierung von SLAB mit verdampfenden Lachen, horizontalen/aufsteigenden Strahlen, Momentanfreisetzung und Plume-Puff-Übergang. Optionale Tropfen-, Bodenwärme- und Realfluid-Erweiterungen sind vom historischen Pfad getrennt. Fortran-Vergleiche und 38 Feld-/Windkanalversuche sind dokumentiert; einige Beobachtungsdaten werden separat benötigt.
+Python-Neuimplementierung von SLAB mit verdampfenden Lachen, horizontalen/aufsteigenden Strahlen, Momentanfreisetzung und Plume-Puff-Übergang. Optionale Tropfen-, Bodenwärme- und Realfluid-Erweiterungen sind vom historischen Pfad getrennt. Fortran-Vergleiche und 38 Endpunktdatensätze aus 37 eigenständigen Versuchen in der Publikation sind dokumentiert; einige Beobachtungsdaten werden separat benötigt. [DOI](https://doi.org/10.1016/j.jlp.2026.106239)
 
 ### [slabx-lh2](https://github.com/lyullee/slabx-lh2)
 
@@ -240,7 +261,7 @@ Reproduzierbarkeitsarchiv für lokale Wasserstoffenergetik und gitterbestimmte M
 
 ### [qsafety-qae](https://github.com/lyullee/qsafety-qae)
 
-Vergleicht exakte gewichtete Wahrscheinlichkeiten, Monte Carlo und ideale Maximum-Likelihood-QAE für endliche Sicherheits-/Zuverlässigkeitsmischungen. NumPy-Kern, CSV/CLI, Qiskit-/Grover-/Aer-Prüfungen und optionale IBM-Ausführung. Gleiche Oracle-Abfragebudgets erlauben Methodenvergleiche, belegen aber keinen Hardware-Quantenvorteil.
+Vergleicht exakte gewichtete Wahrscheinlichkeiten, Monte Carlo und ideale Maximum-Likelihood-QAE für endliche Sicherheits-/Zuverlässigkeitsmischungen. NumPy-Kern, CSV/CLI, Qiskit-/Grover-/Aer-Prüfungen und optionale IBM-Ausführung. Gleiche Oracle-Abfragebudgets erlauben Methodenvergleiche, belegen aber keinen Hardware-Quantenvorteil. [DOI](https://doi.org/10.1016/j.jlp.2026.106263)
 
 ### [psa-qae-resource-audit](https://github.com/lyullee/psa-qae-resource-audit)
 
