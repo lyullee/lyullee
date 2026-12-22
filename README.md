@@ -56,7 +56,7 @@ This profile covers **41 research/software projects**, grouped by purpose. Toget
 | Safety knowledge systems | saga-py · saga-sts |
 | Release sources and dispersion | SwiftFlowDispersion · plumeswift · slabx · slabx-lh2 · degadisx · degali · lh2poolx · DynamicLH2PoolX |
 | Fire and storage-tank analysis | pifira · lh2-psv-tno-risk · lpg-fire-simulator |
-| Ammonia supply-system screening | ammonia-supply-risk · ress-ammonia-safety-portfolios |
+| Ammonia supply-system screening | ammonia-supply-risk · ammonia-safety-portfolios |
 | Human reliability and risk-based inspection | human-reliability-toolkit · api581-risk-analysis |
 | Bioenergy and sustainability | adm1-tea-lca |
 | Materials and quantum methods | hydrogen-mlip-md · materials-corrosion-toolkit · hydrogen-local-energetics · qsafety-qae · psa-qae-resource-audit · nbcp-magnetocaloric-quantum-spectral-flow |
@@ -323,11 +323,11 @@ A research record and lightweight post-processing package linking LH₂ tank sel
 
 ## Ammonia supply-system screening
 
-### [ress-ammonia-safety-portfolios](https://github.com/lyullee/ress-ammonia-safety-portfolios)
+### [ammonia-safety-portfolios](https://github.com/lyullee/ammonia-safety-portfolios)
 
 CC BY 4.0 archive from a modeling study of ammonia supply safety. Version 1.1.0 adds the supplementary methods PDF, selected aggregate results and figures. The study compares risk-target coverage and modeled costs across portfolios under its stated assumptions.
 
-All 74 files listed in the v1.1.0 release ZIP match its checksum manifest. The public files support checking reported tables and figures. A full model rerun requires inputs and code outside the public archive. The earlier v1.0.0 archive contains aggregate results in KRW. [v1.1.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.1.0) · [Zenodo](https://doi.org/10.5281/zenodo.25114459) · [v1.0.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.0.0) Version 1.2.0 adds derived risk and cost data, figure inputs and verification code for high-flow risk-target attainment, catalogue costs and held-out comparisons. The verification starts with derived data and fixed catalogue assignments. Source and dispersion simulations are outside the archive. All 16 files in the release checksum manifest matched. [v1.2.0](https://github.com/lyullee/ress-ammonia-safety-portfolios/releases/tag/v1.2.0)
+All 74 files listed in the v1.1.0 release ZIP match its checksum manifest. The public files support checking reported tables and figures. A full model rerun requires inputs and code outside the public archive. The earlier v1.0.0 archive contains aggregate results in KRW. [v1.1.0](https://github.com/lyullee/ammonia-safety-portfolios/releases/tag/v1.1.0) · [Zenodo](https://doi.org/10.5281/zenodo.25114459) · [v1.0.0](https://github.com/lyullee/ammonia-safety-portfolios/releases/tag/v1.0.0) Version 1.2.0 adds derived risk and cost data, figure inputs and verification code for high-flow risk-target attainment, catalogue costs and held-out comparisons. The verification starts with derived data and fixed catalogue assignments. Source and dispersion simulations are outside the archive. All 16 files in the release checksum manifest matched. [v1.2.0](https://github.com/lyullee/ammonia-safety-portfolios/releases/tag/v1.2.0) · [Zenodo v1.2.0](https://doi.org/10.5281/zenodo.25408190)
 
 ### [ammonia-supply-risk](https://github.com/lyullee/ammonia-supply-risk)
 
