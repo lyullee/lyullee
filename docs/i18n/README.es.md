@@ -12,12 +12,12 @@
 [Sobre mí](#sobre-mí)
 [Nuevas aplicaciones públicas](#nuevas-aplicaciones-públicas) · [Proyectos](#proyectos)
 [Contacto y uso científico](#contacto-y-uso-científico)
-[Publicaciones científicas seleccionadas](#publicaciones-científicas-seleccionadas)
+[Publicaciones científicas](#publicaciones-científicas)
 <!-- readme-navigation:end -->
 
 ## Sobre mí
 
-Soy Ugwiyeon Lee (이우귀연, Lyul Lee), de Korea Gas Safety Corporation, en la República de Corea. Desarrollo software científico en la intersección de la ingeniería química, la seguridad de procesos y la investigación computacional. Trabajo con equipos de hidrógeno, términos fuente, charcos de hidrógeno líquido, dispersión e incendios, asistentes documentales, energética atómica del hidrógeno y métodos cuánticos. Priorizo supuestos físicos explícitos, balances de masa y energía, convergencia, comparación experimental independiente y procedencia de datos. Distingo la verificación del software, la validación física y las mediciones en hardware cuántico.
+Soy **Ugwiyeon Lee (이우귀연, Lyul Lee)**, afiliado a **Korea Gas Safety Corporation** y a **Chungbuk National University**, en la República de Corea. Desarrollo software científico en la intersección de la ingeniería química, la seguridad de procesos y la investigación computacional. Trabajo con equipos de hidrógeno, términos fuente, charcos de hidrógeno líquido, dispersión e incendios, asistentes documentales, energética atómica del hidrógeno y métodos cuánticos. Priorizo supuestos físicos explícitos, balances de masa y energía, convergencia, comparación experimental independiente y procedencia de datos. Distingo la verificación del software, la validación física y las mediciones en hardware cuántico.
 
 También trabajo en cribado de suministro de amoníaco, separación dinámica PSA/VPSA y exposición térmica transitoria con análisis de sensibilidad.
 
@@ -25,24 +25,82 @@ Mis herramientas incluyen también monitoreo de procesos, fiabilidad humana, ins
 
 > Guía localizada del README principal en inglés: objetivos, funciones y límites de la evidencia de los 41 proyectos. Los detalles técnicos están en la versión inglesa y en cada repositorio. Revisión: 2026-12-22; no se repitieron de forma independiente los cálculos de validación para esta actualización.
 
-## Publicaciones científicas seleccionadas
+## Publicaciones científicas
 
 <!-- publications:start -->
+**16 artículos de revista** identificados mediante el nombre del autor y sus afiliaciones. Orden descendente por Journal Impact Factor (JIF) 2025 verificado. Para Journal of Molecular Liquids, no se ha verificado el JIF 2025 y se muestra por separado el valor de 2024. A continuación figuran revistas sin JIF verificado, con los artículos de cada grupo por fecha de publicación descendente.
+
+### [CO2 absorption mechanism in aqueous ternary solutions of alkanolamines: Experimental and thermodynamic modeling approaches](https://doi.org/10.1016/j.cej.2021.132044)
+
+Seung-Mo Kim, Kyung-Min Kim, Bong-Keun Choi, Ji-Hun Mun, Beom-Ju Shin, **Ugwiyeon Lee**, Chae-Ho Shin, Jungkyu Choi, Byoung-Moo Min, Ung Lee, Jong-Ho Moon · Coautor · Chemical Engineering Journal, 428, 132044 (2022) · SCIE · [2025 JIF 12.5](https://lib.nbt.edu.cn/subject/indexed/paper_print.php?sid=13830&son=if&whatdb=scie)
+
+### [Selecting classical and quantum estimators for rare events in hydrogen process safety risk assessment](https://doi.org/10.1016/j.jlp.2026.106263)
+
+**Ugwiyeon Lee**, Seong-Yun Bae, Hakrae Kim, Jungsu Lee, Jinseo Kim · Primer autor · SCIE · Journal of Loss Prevention in the Process Industries, 106, 106263 (2027) · [2025 JIF 4.8](https://www.sciencedirect.com/science/journal/09504230)
+
+Compara estimadores clásicos y cuánticos de eventos raros con ejemplos de GLP, HyRAM+ y HELPR. Examina la selección con precisión comparable y costes de implementación, así como los límites de las consultas ideales y la estimación de poblaciones reales. El muestreo de importancia de HELPR redujo la varianza estimada en un factor de aproximadamente 21. La precisión en la población real y el coste integral requieren verificación adicional.
+
+Software relacionado · [qsafety-qae](https://github.com/lyullee/qsafety-qae)
+
 ### [Verification of slabx against SLAB and conditional evaluation of the dense-gas dispersion model for LNG pool releases](https://doi.org/10.1016/j.jlp.2026.106239)
 
-**Ugwiyeon Lee**, HakRae Kim, Jeongseok Oh, Jin-Han Lee · Primer autor · SCIE · Journal of Loss Prevention in the Process Industries, 105 (Part 2), 106239 (2027)
+**Ugwiyeon Lee**, HakRae Kim, Jeongseok Oh, Jin-Han Lee · Primer autor · SCIE · Journal of Loss Prevention in the Process Industries, 105 (Part 2), 106239 (2027) · [2025 JIF 4.8](https://www.sciencedirect.com/science/journal/09504230)
 
 Se cotejaron cinco ejemplos del manual y 108 entradas aleatorias con SLAB original. Para diez ensayos de charcos de GNL, la distancia al límite inferior de inflamabilidad obtuvo FAC2 = 0,90 con las hipótesis de fuente de referencia. Se documentan los límites de transición y aplicabilidad.
 
 Software del artículo · [slabx](https://github.com/lyullee/slabx) · [v1.0.6 archive](https://doi.org/10.5281/zenodo.22054073)
 
-### [Selecting classical and quantum estimators for rare events in hydrogen process safety risk assessment](https://doi.org/10.1016/j.jlp.2026.106263)
+### [Evaluating ionic behavior of bicarbonate and carbamate species in blended Diisopropanolamine/2-amino-2-methyl propanol aqueous solutions using CO2 solubility experimental data and electrolyte activity coefficient models](https://doi.org/10.1016/j.molliq.2024.124348)
 
-**Ugwiyeon Lee**, Seong-Yun Bae, Hakrae Kim, Jungsu Lee, Jinseo Kim · Primer autor · SCIE · Journal of Loss Prevention in the Process Industries, 106, 106263 (2027)
+**Ugwiyeon Lee**, Ji-Hun Mun, Jin-Young Cha, Sijan Devkota, Beom-Ju Shin, Sung Jong Jo, Kyungjae Tak, Ung Lee, Tae-Hyun Bae, Shaukat Ali Mazari, Jong-Ho Moon · Co-primer autor · Journal of Molecular Liquids, 398, 124348 (2024) · [2024 JIF 5.2](https://www.iit.comillas.edu/publicacion/info_revista/en/789/Journal_of_Molecular_Liquids) · JIF 2025 no disponible
 
-Compara estimadores clásicos y cuánticos de eventos raros con ejemplos de GLP, HyRAM+ y HELPR. Examina la selección con precisión comparable y costes de implementación, así como los límites de las consultas ideales y la estimación de poblaciones reales. El muestreo de importancia de HELPR redujo la varianza estimada en un factor de aproximadamente 21. La precisión en la población real y el coste integral requieren verificación adicional.
+### [Analog Gauge Digitization for Monitoring Medical Liquid Oxygen Storage Tanks: Algorithm Development and Performance Evaluation](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003294830)
 
-Software relacionado · [qsafety-qae](https://github.com/lyullee/qsafety-qae)
+GeunYeong Kim, JiYun Kim, **Ugwiyeon Lee**, HakRae Kim · Coautor · KCI · Journal of the Korean Institute of Gas, 29(4), 53–68 (2025) · DOI 10.7842/kigas.2025.29.4.53
+
+### [Development of Gas Cylinder and Charging Workers Risk Recognition System in Thermal Image Based on AI YOLO](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003294831)
+
+JiYun Kim, GeunYoung Kim, HakRae Kim, **Ugwiyeon Lee** · Autor de correspondencia · KCI · Journal of the Korean Institute of Gas, 29(4), 69–82 (2025) · DOI 10.7842/kigas.2025.29.4.69
+
+### [A Study on the Application Direction of YOLO-Based Object Recognition Technology for Gas Facility Detection and Condition Classification](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003216991)
+
+Minsu Choi, Donghee Han, JaeWoong Lee, HakRae Kim, **Ugwiyeon Lee** · Autor de correspondencia · KCI · Journal of the Korean Institute of Gas, 29(2), 43–50 (2025) · DOI 10.7842/kigas.2025.29.2.43
+
+### [Development and Validation of a User-Friendly Displacement Stress Analysis Model for City Gas Pipelines Based on KGS FS551 and ASME B31.3](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003194304)
+
+Donghee Han, Minsu Choi, JaeWoong Lee, **Ugwiyeon Lee**, HakRae Kim · Coautor · KCI · Journal of the Korean Institute of Gas, 29(1), 89–100 (2025) · DOI 10.7842/kigas.2025.29.1.89
+
+### [Study on Real-time Monitoring and Risk Prediction Model for Cryogenic Storage Tanks](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003194303)
+
+HakRae Kim, SeokJun Kim, JaeWoong Lee, MinSu Choi, DongHee Han, **Ugwiyeon Lee** · Autor de correspondencia · KCI · Journal of the Korean Institute of Gas, 29(1), 74–88 (2025) · DOI 10.7842/kigas.2025.29.1.74
+
+### [Development of Algorithm for Vibration Analysis Automation of Rotating Equipments Based on ISO 20816](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003100844)
+
+JaeWoong Lee, **Ugwiyeon Lee**, Jeongseok Oh · Autor de correspondencia · KCI · Journal of the Korean Institute of Gas, 28(2), 93–104 (2024) · DOI 10.7842/kigas.2024.28.2.93
+
+### [Smart Home Safety Platform Program for City Gas Leakage](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002551702)
+
+HyunMin Ji, **Ugwiyeon Lee**, Jung-Suk Oh · Coautor · KCI · Journal of the Korean Institute of Gas, 23(6), 97–102 (2019) · DOI 10.7842/kigas.2019.23.6.97
+
+### [A Development of Consequence Analysis System for Combustible Materials Release Events Based on HTML5 Web](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002551696)
+
+**Ugwiyeon Lee**, HyunMin Ji, Jung-Suk Oh, Wan-Su Cho · Primer autor · KCI · Journal of the Korean Institute of Gas, 23(6), 39–60 (2019) · DOI 10.7842/kigas.2019.23.6.39
+
+### [Deep Learning(CNN) based Worker Detection on Infrared Radiation Image Analysis](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002429860)
+
+Wonsik Oh, **Ugwiyeon Lee**, Jung-Suk Oh · Autor de correspondencia · KCI · Journal of the Korean Institute of Gas, 22(6), 8–15 (2018) · DOI 10.7842/kigas.2018.22.6.8
+
+### [Development of Performance Test Procedure for the Excess Flow Valve for Buried Piping for the Domestic LPG Mass Supply System](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002429861)
+
+Chanyeong Jang, **Ugwiyeon Lee**, Jin-Han Lee · Coautor · KCI · Journal of the Korean Institute of Gas, 22(6), 16–27 (2018) · DOI 10.7842/kigas.2018.22.6.16
+
+### [Excess Flow Valves for Underground Gas Pipeline and their Performance Testing Equipment Development](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002382389)
+
+**Ugwiyeon Lee**, Yukyung Joo, Jin-Han Lee · Primer autor y autor de correspondencia · KCI · Journal of the Korean Institute of Gas, 22(4), 74–81 (2018) · DOI 10.7842/kigas.2018.22.4.74
+
+### [A Study on Natural Gas Dispersion Modeling for Gas Safety Platform Development](https://doi.org/10.14257/ijca.2017.10.12.14)
+
+**Ugwiyeon Lee**, Jeong Seok Oh · Primer autor · International Journal of Control and Automation, 10(12), 147–164 (2017) · JIF 2025 no verificado
 <!-- publications:end -->
 
 ## Nuevas aplicaciones públicas
