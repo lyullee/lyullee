@@ -28,15 +28,11 @@
 ## 学術誌論文
 
 <!-- publications:start -->
-著者名と所属を照合して確認した **学術誌論文16件**。確認済みの2025年 Journal Impact Factor（JIF）の降順で掲載しています。Journal of Molecular Liquids は2025年のJIFを確認できていないため、2024年の数値を別に明示しています。JIF未確認の学術誌は後に配置し、各グループ内では刊行号の新しい順に掲載しています。
-
-### [CO2 absorption mechanism in aqueous ternary solutions of alkanolamines: Experimental and thermodynamic modeling approaches](https://doi.org/10.1016/j.cej.2021.132044)
-
-Seung-Mo Kim, Kyung-Min Kim, Bong-Keun Choi, Ji-Hun Mun, Beom-Ju Shin, **Ugwiyeon Lee**, Chae-Ho Shin, Jungkyu Choi, Byoung-Moo Min, Ung Lee, Jong-Ho Moon · 共著者 · Chemical Engineering Journal, 428, 132044 (2022) · SCIE · [2025 JIF 12.5](https://lib.nbt.edu.cn/subject/indexed/paper_print.php?sid=13830&son=if&whatdb=scie)
+筆頭著者・共同筆頭著者・責任著者として確認された **学術誌論文11件**。
 
 ### [Selecting classical and quantum estimators for rare events in hydrogen process safety risk assessment](https://doi.org/10.1016/j.jlp.2026.106263)
 
-**Ugwiyeon Lee**, Seong-Yun Bae, Hakrae Kim, Jungsu Lee, Jinseo Kim · 筆頭著者 · SCIE · Journal of Loss Prevention in the Process Industries, 106, 106263 (2027) · [2025 JIF 4.8](https://www.sciencedirect.com/science/journal/09504230)
+**Ugwiyeon Lee**, Seong-Yun Bae, Hakrae Kim, Jungsu Lee, Jinseo Kim · 筆頭著者 · SCIE · Journal of Loss Prevention in the Process Industries, 106, 106263 (2027)
 
 LPG、HyRAM+、HELPR の事例で古典・量子の稀少事象推定法を比較しました。同等精度と実装費用を考慮した推定法選択を検討し、理想的な問い合わせ比較と実母集団推定の限界を示しています。 HELPR の重要度サンプリングで推定分散が約21分の1に低下したと報告しています。実母集団の推定精度と全工程の費用には追加検証が必要です。
 
@@ -44,7 +40,7 @@ LPG、HyRAM+、HELPR の事例で古典・量子の稀少事象推定法を比�
 
 ### [Verification of slabx against SLAB and conditional evaluation of the dense-gas dispersion model for LNG pool releases](https://doi.org/10.1016/j.jlp.2026.106239)
 
-**Ugwiyeon Lee**, HakRae Kim, Jeongseok Oh, Jin-Han Lee · 筆頭著者 · SCIE · Journal of Loss Prevention in the Process Industries, 105 (Part 2), 106239 (2027) · [2025 JIF 4.8](https://www.sciencedirect.com/science/journal/09504230)
+**Ugwiyeon Lee**, HakRae Kim, Jeongseok Oh, Jin-Han Lee · 筆頭著者 · SCIE · Journal of Loss Prevention in the Process Industries, 105 (Part 2), 106239 (2027)
 
 SLAB 原版に対しマニュアル事例5件と無作為入力108件を照合しました。LNG プール試験10件の爆発下限界距離の評価では基準放出源条件で FAC2 が0.90となり、遷移区間と適用範囲の限界も示しました。
 
@@ -52,11 +48,7 @@ SLAB 原版に対しマニュアル事例5件と無作為入力108件を照合�
 
 ### [Evaluating ionic behavior of bicarbonate and carbamate species in blended Diisopropanolamine/2-amino-2-methyl propanol aqueous solutions using CO2 solubility experimental data and electrolyte activity coefficient models](https://doi.org/10.1016/j.molliq.2024.124348)
 
-**Ugwiyeon Lee**, Ji-Hun Mun, Jin-Young Cha, Sijan Devkota, Beom-Ju Shin, Sung Jong Jo, Kyungjae Tak, Ung Lee, Tae-Hyun Bae, Shaukat Ali Mazari, Jong-Ho Moon · 共同筆頭著者 · Journal of Molecular Liquids, 398, 124348 (2024) · [2024 JIF 5.2](https://www.iit.comillas.edu/publicacion/info_revista/en/789/Journal_of_Molecular_Liquids) · 2025 JIF 未確認
-
-### [Analog Gauge Digitization for Monitoring Medical Liquid Oxygen Storage Tanks: Algorithm Development and Performance Evaluation](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003294830)
-
-GeunYeong Kim, JiYun Kim, **Ugwiyeon Lee**, HakRae Kim · 共著者 · KCI · Journal of the Korean Institute of Gas, 29(4), 53–68 (2025) · DOI 10.7842/kigas.2025.29.4.53
+**Ugwiyeon Lee**, Ji-Hun Mun, Jin-Young Cha, Sijan Devkota, Beom-Ju Shin, Sung Jong Jo, Kyungjae Tak, Ung Lee, Tae-Hyun Bae, Shaukat Ali Mazari, Jong-Ho Moon · 共同筆頭著者 · Journal of Molecular Liquids, 398, 124348 (2024)
 
 ### [Development of Gas Cylinder and Charging Workers Risk Recognition System in Thermal Image Based on AI YOLO](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003294831)
 
@@ -66,10 +58,6 @@ JiYun Kim, GeunYoung Kim, HakRae Kim, **Ugwiyeon Lee** · 責任著者 · KCI ·
 
 Minsu Choi, Donghee Han, JaeWoong Lee, HakRae Kim, **Ugwiyeon Lee** · 責任著者 · KCI · Journal of the Korean Institute of Gas, 29(2), 43–50 (2025) · DOI 10.7842/kigas.2025.29.2.43
 
-### [Development and Validation of a User-Friendly Displacement Stress Analysis Model for City Gas Pipelines Based on KGS FS551 and ASME B31.3](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003194304)
-
-Donghee Han, Minsu Choi, JaeWoong Lee, **Ugwiyeon Lee**, HakRae Kim · 共著者 · KCI · Journal of the Korean Institute of Gas, 29(1), 89–100 (2025) · DOI 10.7842/kigas.2025.29.1.89
-
 ### [Study on Real-time Monitoring and Risk Prediction Model for Cryogenic Storage Tanks](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003194303)
 
 HakRae Kim, SeokJun Kim, JaeWoong Lee, MinSu Choi, DongHee Han, **Ugwiyeon Lee** · 責任著者 · KCI · Journal of the Korean Institute of Gas, 29(1), 74–88 (2025) · DOI 10.7842/kigas.2025.29.1.74
@@ -77,10 +65,6 @@ HakRae Kim, SeokJun Kim, JaeWoong Lee, MinSu Choi, DongHee Han, **Ugwiyeon Lee**
 ### [Development of Algorithm for Vibration Analysis Automation of Rotating Equipments Based on ISO 20816](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003100844)
 
 JaeWoong Lee, **Ugwiyeon Lee**, Jeongseok Oh · 責任著者 · KCI · Journal of the Korean Institute of Gas, 28(2), 93–104 (2024) · DOI 10.7842/kigas.2024.28.2.93
-
-### [Smart Home Safety Platform Program for City Gas Leakage](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002551702)
-
-HyunMin Ji, **Ugwiyeon Lee**, Jung-Suk Oh · 共著者 · KCI · Journal of the Korean Institute of Gas, 23(6), 97–102 (2019) · DOI 10.7842/kigas.2019.23.6.97
 
 ### [A Development of Consequence Analysis System for Combustible Materials Release Events Based on HTML5 Web](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002551696)
 
@@ -90,17 +74,13 @@ HyunMin Ji, **Ugwiyeon Lee**, Jung-Suk Oh · 共著者 · KCI · Journal of the 
 
 Wonsik Oh, **Ugwiyeon Lee**, Jung-Suk Oh · 責任著者 · KCI · Journal of the Korean Institute of Gas, 22(6), 8–15 (2018) · DOI 10.7842/kigas.2018.22.6.8
 
-### [Development of Performance Test Procedure for the Excess Flow Valve for Buried Piping for the Domestic LPG Mass Supply System](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002429861)
-
-Chanyeong Jang, **Ugwiyeon Lee**, Jin-Han Lee · 共著者 · KCI · Journal of the Korean Institute of Gas, 22(6), 16–27 (2018) · DOI 10.7842/kigas.2018.22.6.16
-
 ### [Excess Flow Valves for Underground Gas Pipeline and their Performance Testing Equipment Development](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002382389)
 
 **Ugwiyeon Lee**, Yukyung Joo, Jin-Han Lee · 筆頭・責任著者 · KCI · Journal of the Korean Institute of Gas, 22(4), 74–81 (2018) · DOI 10.7842/kigas.2018.22.4.74
 
 ### [A Study on Natural Gas Dispersion Modeling for Gas Safety Platform Development](https://doi.org/10.14257/ijca.2017.10.12.14)
 
-**Ugwiyeon Lee**, Jeong Seok Oh · 筆頭著者 · International Journal of Control and Automation, 10(12), 147–164 (2017) · 2025 JIF 未確認
+**Ugwiyeon Lee**, Jeong Seok Oh · 筆頭著者 · International Journal of Control and Automation, 10(12), 147–164 (2017)
 <!-- publications:end -->
 
 ## 新しい公開アプリケーション

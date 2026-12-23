@@ -29,15 +29,11 @@ I focus on **traceable scientific computing**: mass and energy accounting, numer
 ## Journal publications
 
 <!-- publications:start -->
-**16 journal articles** identified by author name and affiliation. Ranked by verified 2025 Journal Impact Factor (JIF), descending. The Journal of Molecular Liquids has no verified 2025 JIF, so its 2024 value is shown separately. Journals without a verified JIF follow, with papers in reverse issue-date order within each group.
-
-### [CO2 absorption mechanism in aqueous ternary solutions of alkanolamines: Experimental and thermodynamic modeling approaches](https://doi.org/10.1016/j.cej.2021.132044)
-
-Seung-Mo Kim, Kyung-Min Kim, Bong-Keun Choi, Ji-Hun Mun, Beom-Ju Shin, **Ugwiyeon Lee**, Chae-Ho Shin, Jungkyu Choi, Byoung-Moo Min, Ung Lee, Jong-Ho Moon · Co-author · Chemical Engineering Journal, 428, 132044 (2022) · SCIE · [2025 JIF 12.5](https://lib.nbt.edu.cn/subject/indexed/paper_print.php?sid=13830&son=if&whatdb=scie)
+**11 journal articles** with verified first, co-first or corresponding authorship.
 
 ### [Selecting classical and quantum estimators for rare events in hydrogen process safety risk assessment](https://doi.org/10.1016/j.jlp.2026.106263)
 
-**Ugwiyeon Lee**, Seong-Yun Bae, Hakrae Kim, Jungsu Lee, Jinseo Kim · First author · SCIE · Journal of Loss Prevention in the Process Industries, 106, 106263 (2027) · [2025 JIF 4.8](https://www.sciencedirect.com/science/journal/09504230)
+**Ugwiyeon Lee**, Seong-Yun Bae, Hakrae Kim, Jungsu Lee, Jinseo Kim · First author · SCIE · Journal of Loss Prevention in the Process Industries, 106, 106263 (2027)
 
 Compares classical and quantum rare-event estimators using LPG, HyRAM+ and HELPR examples. The study examines estimator selection at matched precision and implementation cost, and reports limitations of ideal-query comparisons and physical population estimation. The paper reports about a 21-fold reduction in estimated variance with HELPR importance sampling. Actual population-estimation accuracy and end-to-end cost remain unverified.
 
@@ -45,7 +41,7 @@ Related software · [qsafety-qae](https://github.com/lyullee/qsafety-qae)
 
 ### [Verification of slabx against SLAB and conditional evaluation of the dense-gas dispersion model for LNG pool releases](https://doi.org/10.1016/j.jlp.2026.106239)
 
-**Ugwiyeon Lee**, HakRae Kim, Jeongseok Oh, Jin-Han Lee · First author · SCIE · Journal of Loss Prevention in the Process Industries, 105 (Part 2), 106239 (2027) · [2025 JIF 4.8](https://www.sciencedirect.com/science/journal/09504230)
+**Ugwiyeon Lee**, HakRae Kim, Jeongseok Oh, Jin-Han Lee · First author · SCIE · Journal of Loss Prevention in the Process Industries, 105 (Part 2), 106239 (2027)
 
 Five manual cases and 108 randomized inputs were checked against the original SLAB implementation. For ten LNG pool trials, the primary LFL-distance evaluation yielded FAC2 0.90 under the baseline source assumptions. The article documents transition and applicability limits.
 
@@ -53,11 +49,7 @@ Software · [slabx](https://github.com/lyullee/slabx) · [v1.0.6 archive](https:
 
 ### [Evaluating ionic behavior of bicarbonate and carbamate species in blended Diisopropanolamine/2-amino-2-methyl propanol aqueous solutions using CO2 solubility experimental data and electrolyte activity coefficient models](https://doi.org/10.1016/j.molliq.2024.124348)
 
-**Ugwiyeon Lee**, Ji-Hun Mun, Jin-Young Cha, Sijan Devkota, Beom-Ju Shin, Sung Jong Jo, Kyungjae Tak, Ung Lee, Tae-Hyun Bae, Shaukat Ali Mazari, Jong-Ho Moon · Co-first author · Journal of Molecular Liquids, 398, 124348 (2024) · [2024 JIF 5.2](https://www.iit.comillas.edu/publicacion/info_revista/en/789/Journal_of_Molecular_Liquids) · 2025 JIF unavailable
-
-### [Analog Gauge Digitization for Monitoring Medical Liquid Oxygen Storage Tanks: Algorithm Development and Performance Evaluation](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003294830)
-
-GeunYeong Kim, JiYun Kim, **Ugwiyeon Lee**, HakRae Kim · Co-author · KCI · Journal of the Korean Institute of Gas, 29(4), 53–68 (2025) · DOI 10.7842/kigas.2025.29.4.53
+**Ugwiyeon Lee**, Ji-Hun Mun, Jin-Young Cha, Sijan Devkota, Beom-Ju Shin, Sung Jong Jo, Kyungjae Tak, Ung Lee, Tae-Hyun Bae, Shaukat Ali Mazari, Jong-Ho Moon · Co-first author · Journal of Molecular Liquids, 398, 124348 (2024)
 
 ### [Development of Gas Cylinder and Charging Workers Risk Recognition System in Thermal Image Based on AI YOLO](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003294831)
 
@@ -67,10 +59,6 @@ JiYun Kim, GeunYoung Kim, HakRae Kim, **Ugwiyeon Lee** · Corresponding author �
 
 Minsu Choi, Donghee Han, JaeWoong Lee, HakRae Kim, **Ugwiyeon Lee** · Corresponding author · KCI · Journal of the Korean Institute of Gas, 29(2), 43–50 (2025) · DOI 10.7842/kigas.2025.29.2.43
 
-### [Development and Validation of a User-Friendly Displacement Stress Analysis Model for City Gas Pipelines Based on KGS FS551 and ASME B31.3](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003194304)
-
-Donghee Han, Minsu Choi, JaeWoong Lee, **Ugwiyeon Lee**, HakRae Kim · Co-author · KCI · Journal of the Korean Institute of Gas, 29(1), 89–100 (2025) · DOI 10.7842/kigas.2025.29.1.89
-
 ### [Study on Real-time Monitoring and Risk Prediction Model for Cryogenic Storage Tanks](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003194303)
 
 HakRae Kim, SeokJun Kim, JaeWoong Lee, MinSu Choi, DongHee Han, **Ugwiyeon Lee** · Corresponding author · KCI · Journal of the Korean Institute of Gas, 29(1), 74–88 (2025) · DOI 10.7842/kigas.2025.29.1.74
@@ -78,10 +66,6 @@ HakRae Kim, SeokJun Kim, JaeWoong Lee, MinSu Choi, DongHee Han, **Ugwiyeon Lee**
 ### [Development of Algorithm for Vibration Analysis Automation of Rotating Equipments Based on ISO 20816](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003100844)
 
 JaeWoong Lee, **Ugwiyeon Lee**, Jeongseok Oh · Corresponding author · KCI · Journal of the Korean Institute of Gas, 28(2), 93–104 (2024) · DOI 10.7842/kigas.2024.28.2.93
-
-### [Smart Home Safety Platform Program for City Gas Leakage](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002551702)
-
-HyunMin Ji, **Ugwiyeon Lee**, Jung-Suk Oh · Co-author · KCI · Journal of the Korean Institute of Gas, 23(6), 97–102 (2019) · DOI 10.7842/kigas.2019.23.6.97
 
 ### [A Development of Consequence Analysis System for Combustible Materials Release Events Based on HTML5 Web](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002551696)
 
@@ -91,17 +75,13 @@ HyunMin Ji, **Ugwiyeon Lee**, Jung-Suk Oh · Co-author · KCI · Journal of the 
 
 Wonsik Oh, **Ugwiyeon Lee**, Jung-Suk Oh · Corresponding author · KCI · Journal of the Korean Institute of Gas, 22(6), 8–15 (2018) · DOI 10.7842/kigas.2018.22.6.8
 
-### [Development of Performance Test Procedure for the Excess Flow Valve for Buried Piping for the Domestic LPG Mass Supply System](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002429861)
-
-Chanyeong Jang, **Ugwiyeon Lee**, Jin-Han Lee · Co-author · KCI · Journal of the Korean Institute of Gas, 22(6), 16–27 (2018) · DOI 10.7842/kigas.2018.22.6.16
-
 ### [Excess Flow Valves for Underground Gas Pipeline and their Performance Testing Equipment Development](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002382389)
 
 **Ugwiyeon Lee**, Yukyung Joo, Jin-Han Lee · First and corresponding author · KCI · Journal of the Korean Institute of Gas, 22(4), 74–81 (2018) · DOI 10.7842/kigas.2018.22.4.74
 
 ### [A Study on Natural Gas Dispersion Modeling for Gas Safety Platform Development](https://doi.org/10.14257/ijca.2017.10.12.14)
 
-**Ugwiyeon Lee**, Jeong Seok Oh · First author · International Journal of Control and Automation, 10(12), 147–164 (2017) · 2025 JIF unverified
+**Ugwiyeon Lee**, Jeong Seok Oh · First author · International Journal of Control and Automation, 10(12), 147–164 (2017)
 <!-- publications:end -->
 
 ## Project guide
